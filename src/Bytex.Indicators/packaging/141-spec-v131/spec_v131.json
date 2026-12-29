@@ -1,0 +1,2767 @@
+{
+ "version": "1.31",
+ "date": "2026-12-29",
+ "supersedes": "1.30",
+ "covers_rounds": "1~141",
+ "judge": {
+  "width_px": 210,
+  "height_px": 118,
+  "note": "판정 폭은 210 고정. 270·360은 참고치(040).",
+  "px_floor_scaling": "s = W/210",
+  "min_width_for_1px_stroke_at_7pct": 188.3,
+  "font_pct_required_formula": "100/(stroke_over_em * h)  [Bold 13.5%em, h = 118*W/210]",
+  "font_pct_required_examples": {
+   "160": 8.24,
+   "180": 7.32,
+   "188": 7.01,
+   "210": 6.28,
+   "270": 4.88,
+   "360": 3.66
+  },
+  "scaling_note": "104: % 규칙은 폭에 비례해 자동으로 따라가지만 px 하한(획 1·잉크 12·얼굴 12·여백 8·숫자 14·테두리 2)은 210x118에서 정해진 고정값이다. 다른 폭에서는 하한 x (W/210)으로 스케일하고, 스케일 값이 1px 미만이면 1px로 반올림해 기록한다. 폰트 7% 목표는 W>=188.3px에서만 획 1px을 보장한다(160px에서 0.85px).",
+  "source": [
+   "104"
+  ],
+  "aspect": "16:9",
+  "aspect_scope": "16:9_only",
+  "vertical_surface_note": "125: 210x118은 16:9 화면 전용이다. 세로 영상은 4:5 크롭에서 판정하며, 그때 보이는 폭은 94.5px(높이 118x0.8 = 94.4, 폭 210x0.45 = 94.5), 높이는 118 그대로다(120).",
+  "vertical_judge_px": [
+   94.5,
+   118
+  ]
+ },
+ "title": {
+  "width_em_max": 24.0,
+  "width_em_target": 22.0,
+  "em_formula": "0.922*음절 + 0.229*공백 + 0.578*숫자 + 0.953*% + 0.583*영문소문자 + 0.641*영문대문자",
+  "width_px_max_at_16px": 384,
+  "lines": {
+   "max": 1,
+   "allowed": 2
+  },
+  "verdict_phrase_count": 1,
+  "head11_verdict": true,
+  "num_verdict_max": 1,
+  "num_evidence_max": 0,
+  "thumb_overlap_max": 1,
+  "source": [
+   "002",
+   "005",
+   "018",
+   "022",
+   "046",
+   "048",
+   "079",
+   "080",
+   "081",
+   "106",
+   "108",
+   "110",
+   "112"
+  ],
+  "em_coefficients": {
+   "hangul": 0.922,
+   "latin": 0.583,
+   "upper": 0.641,
+   "digit": 0.578,
+   "pct": 0.953,
+   "space": 0.229,
+   "punct": 0.312
+  },
+  "em_coefficients_source": [
+   "079",
+   "080"
+  ],
+  "em_coefficients_note": "079(192px)·080(16px) 실측 클래스 평균. 046 표(0.920/0.220/0.521/0.880/0.613/0.685)를 대체한다. 한글 0.922는 046 표 0.920과 0.2% 차이(24자에서 0.05em≈0.8px@16px)로, 실측값을 쓴다.",
+  "em_latin_table": {
+   "A": 0.632,
+   "B": 0.674,
+   "C": 0.651,
+   "D": 0.707,
+   "E": 0.608,
+   "F": 0.576,
+   "G": 0.709,
+   "H": 0.749,
+   "I": 0.319,
+   "J": 0.559,
+   "K": 0.675,
+   "L": 0.568,
+   "M": 0.842,
+   "N": 0.742,
+   "O": 0.762,
+   "P": 0.658,
+   "Q": 0.762,
+   "R": 0.669,
+   "S": 0.616,
+   "T": 0.618,
+   "U": 0.74,
+   "V": 0.606,
+   "W": 0.904,
+   "X": 0.611,
+   "Y": 0.566,
+   "Z": 0.61,
+   "a": 0.583,
+   "b": 0.637,
+   "c": 0.522,
+   "d": 0.637,
+   "e": 0.573,
+   "f": 0.359,
+   "g": 0.588,
+   "h": 0.631,
+   "i": 0.296,
+   "j": 0.297,
+   "k": 0.589,
+   "l": 0.306,
+   "m": 0.953,
+   "n": 0.632,
+   "o": 0.62,
+   "p": 0.637,
+   "q": 0.637,
+   "r": 0.423,
+   "s": 0.487,
+   "t": 0.408,
+   "u": 0.629,
+   "v": 0.56,
+   "w": 0.846,
+   "x": 0.544,
+   "y": 0.559,
+   "z": 0.501
+  },
+  "em_symbol_table": {
+   ",": 0.311,
+   ".": 0.311,
+   ":": 0.311,
+   "%": 0.951,
+   "(": 0.367,
+   ")": 0.367,
+   "[": 0.367,
+   "]": 0.367,
+   "·": 0.583,
+   "-": 0.364,
+   "/": 0.389,
+   "~": 0.58,
+   "&": 0.723,
+   "+": 0.58,
+   "=": 0.58,
+   "#": 0.58,
+   "@": 0.99
+  },
+  "em_digit": 0.58,
+  "em_latin_table_source": [
+   "081"
+  ],
+  "em_latin_table_note": "081: 영문 평균 계수는 짧은 토큰에서 크게 틀린다(AI 38.6%·ETF 9.8%·AI 반도체 9.6%). 글자별 표는 최대 1.7%. 숫자 0~9는 전부 0.580em 등폭. 기호 표는 자주 쓰는 17자만 담았고 나머지는 em_coefficients.punct로 떨어진다.",
+  "em_lookup_order": [
+   "em_latin_table",
+   "em_symbol_table",
+   "em_digit",
+   "em_coefficients(class)",
+   "em_formula(참고)"
+  ],
+  "em_formula_superseded_by": "title.em_coefficients (C24) · title.em_latin_table (C25)",
+  "hangul_fixed_width_measured": 0.9199,
+  "hangul_width_note": "092: 한글 11,172자 전수 전진 폭이 0.9199em으로 동일(표준편차 0.0000). Noto Sans KR은 한글 음절을 고정폭으로 렌더하므로 한글 글자별 폭 표를 만들지 않는다. 규격 계수 0.922는 0.2% 과대(보수적)라 그대로 쓴다.",
+  "hangul_width_source": "092",
+  "first_fixation_payoff_max": 7,
+  "first_fixation_payoff_target": 5,
+  "first_fixation_note": "106: 제목도 같은 원리. 판정어를 앞 7음절(목표 5)에 두는 것이 090의 판정어 창(16em, 목표 12em)보다 엄격하다. 7음절 = 6.45em으로 12em 목표 안에 들어간다.",
+  "verdict_first_default": true,
+  "title_syllables_max": 14,
+  "title_syllables_target": 10,
+  "verdict_first_note": "108: 090 제목 24건에 음절 규칙을 적용하니 판정어 먼저 9/9 통과, 질의어 먼저 5/15 통과였다. 판정어를 뒤에 두면 7음절 규칙을 통과하기 어렵다. 질의어 먼저는 검색 표면(060)에서만 예외로 두고, 그때도 판정어를 7음절 안에 넣는다.",
+  "syllable_counting": "pronunciation",
+  "syllable_counting_note": "110: 음절은 발음으로 센다. \"3곳\"=2, \"2026년\"=6, \"30%\"=5. 글자 수로 세면 다자리 숫자에서 최대 1음절 과소(108 근사).",
+  "digit_role": "width_only",
+  "digit_role_note": "110: 숫자는 폭을 평균 21.5% 아끼지만 음절은 0개 아낀다(10쌍 중 0건). 음절을 줄이려면 단어를 자른다.",
+  "hangul_numeral_max_syllables": 2,
+  "hangul_numeral_exceptions": [
+   "10곳",
+   "100만"
+  ],
+  "hangul_numeral_note": "110: 1~2음절 한글 수사가 자연스러운 값은 한글이 더 좁다. \"백만\" 1.84em < \"100만\" 2.66em(-44.4%), \"열 곳\" 2.07em < \"10곳\" 2.08em(-0.4%). %·연도·3자리 이상은 아라비아 숫자가 30~56% 좁다.",
+  "arabic_preferred_for": [
+   "percent",
+   "year",
+   "three_or_more_digits",
+   "large_units"
+  ],
+  "verdict_syllables_max": 4,
+  "verdict_syllables_target": 3,
+  "first_fixation_subject_min_syllables": 2,
+  "verdict_share_max": 0.71,
+  "verdict_share_target": 0.43,
+  "verdict_avg_max": 4.0,
+  "verdict_avg_target": 3.5,
+  "verdict_length_note": "112: 090 판정어 24건 평균 3.67음절, 최대 7음절, 4음절 초과 5/24. 첫 고정 7음절에서 판정어가 6음절이면 남는 몫 1, 7음절이면 0이라 대상이 안 보인다. 축약 순서는 수식 구조 제거 -> 단위 제거 -> 숫자 유지(\"100만원 차이\" 7 -> \"100만\" 2).",
+  "em_formula_role": "display_only",
+  "em_formula_note": "119: 이 문자열은 079·080 이전 계수(0.920/0.220/0.521/0.880/0.613/0.685)를 그대로 들고 있었다. 계산은 em_coefficients만 쓴다. 두 곳을 같이 고치는 것을 잊지 않도록 em_formula는 표시용으로 못박는다.",
+  "num_verdict_unit": "quantity_expression",
+  "num_verdict_note": "131: \"숫자 1개\"의 단위를 수량 표현으로 정한다. \"3곳 중 1곳만\"은 숫자 문자 2개지만 비교 하나이므로 1개로 센다(130). 문자 수로 세면 우리 제목 24건 중 5건이 위반이 되고, 수량 표현으로 세면 0건이다.",
+  "num_precise_max": 0,
+  "num_round_share_min": 90.0,
+  "num_round_share_target": 95.0,
+  "num_round_share_note": "130: 우리 제목 24건은 소수 0건·둥근 수 29/30(97%). 정밀도는 크기 지각을 낮추고(Price Precision Effect), 둥근 수는 정서 반응을 키운다(OBHDP 2018). 기록 지표로 둔다.",
+  "num_source": [
+   "130",
+   "086",
+   "110",
+   "005"
+  ],
+  "particle_strip_scope": "any_token",
+  "particle_strip_scope_note": "132: 규격은 \"조사 제거\"라고만 적어 두어 끝 어절만 떼는 해석(132 검사)과 모든 어절을 떼는 해석(122)이 갈렸다. 같은 24건에서 14음절 초과가 6건(끝 어절만) 대 1건(모든 어절)으로 달라진다. 범위를 모든 어절로 못박는다.",
+  "particle_strip_scope_source": [
+   "122",
+   "132"
+  ]
+ },
+ "thumbnail_typography": {
+  "font_pct_min": 5.0,
+  "font_pct_target": 7.0,
+  "weight_axis_min": "Medium",
+  "weight_axis_target": [
+   "SemiBold",
+   "Bold"
+  ],
+  "stroke_over_em_pct_max": 15.0,
+  "stroke_over_em_pct_target": [
+   12.0,
+   13.5
+  ],
+  "text_block_w_pct_max": 89.0,
+  "text_block_w_pct_target": 86.7,
+  "edge_margin_px_min": 8,
+  "edge_margin_px_target": 12,
+  "block_h_share_max": 0.45,
+  "line_height_min": 1.05,
+  "line_height_target": 1.3,
+  "num_h_px_min": 14,
+  "num_h_px_target": 18,
+  "num_h_ratio_min": 1.4,
+  "num_h_ratio_target": 1.8,
+  "tracking_pct_max": 4.0,
+  "source": [
+   "006",
+   "007",
+   "010",
+   "026",
+   "040",
+   "041",
+   "042",
+   "045",
+   "046",
+   "049",
+   "070",
+   "073",
+   "074",
+   "075",
+   "106",
+   "114"
+  ],
+  "text_block_w_pct_rounding": "소수 첫째 자리까지. 24자 88.1%는 상한 89%에 포함.",
+  "weight_axis_forbidden_note": "040·041: 상한 Bold(획/em 13.5%), ExtraBold 14.6%는 이득이 판독으로 환산되지 않는다. 070: 7% Bold가 이미 획 2px를 폭 0.0%로 확보한다. 문헌도 극단 굵기에서 이득이 꺾인다(Beier & Oderkerk 2019, Chung 2013)",
+  "weight_role": "획·대비 전용 (카운터·폭 레버 아님)",
+  "weight_axis_max": "Bold",
+  "weight_axis_max_note": "040: Bold 획/em 13.5%(상한 15.0 이내), ExtraBold 14.6%는 문헌 상한 끝이라 판독 이득이 없다. Black(900)은 040 표에 없지만 상한을 Bold로 두면 자동으로 금지된다 — 열거형으로 두면 Black이 허용도 금지도 아닌 상태가 된다.",
+  "weight_axis_forbidden_derived": [
+   "ExtraBold",
+   "Black"
+  ],
+  "weight_axis_forbidden_derived_note": "weight_axis_max에서 파생한 목록(정보용). 판정은 상한으로 한다.",
+  "weight_axis_min_source": "040 W_Medium_5: 획/em 10.4% · 대비 8.00@210 · 폭 비용 0.0%p. 070은 Regular·SemiBold·Bold·ExtraBold만 쟀고 Medium은 재지 않았다. Regular@5%는 획/em 8.3%(획 1px@210)로 '얇아서 위험한' 구간이라 하한에서 제외한다.",
+  "edge_margin_px_bottom_min": 12,
+  "edge_margin_px_bottom_min_note": "074: 모바일 배지 inset 12(데스크톱 8). 아래 줄이 배지와 같은 줄에 오면 모바일 기준 12px를 비운다.",
+  "risk_syllable_list_path": "087-syllable-sweep/syllable_risk_blacklist.json",
+  "risk_syllable_count": 1263,
+  "risk_syllable_sha256": "3ff047d9b6496aef44365ddd5cf39c1a1374fa44515f1fa736454b13c0d609d1",
+  "risk_syllable_rule": "썸네일 문구에 이 목록의 음절이 하나라도 있으면 보류. 목록은 10px(210px의 4.8%)에서 최소 획 2px 미달인 음절이다. **5.0% 이하 텍스트에만 적용한다** — 6.3% 이상에는 risk_syllable_list_13px_path를 쓴다(136).",
+  "risk_syllable_source": "087",
+  "risk_syllable_note": "목록은 회차 폴더 파일을 정본으로 두고 규격은 경로·개수·해시만 갖는다. 폰트·굵기·크기가 바뀌면 087을 다시 돌려 목록과 해시를 갱신한다.",
+  "number_precision": "round_only",
+  "number_precision_rule": "썸네일 숫자에 소수점 이하 자릿수와 수식어('3곳 중 1곳')를 쓰지 않는다. 정밀 숫자는 제목에만, 근거가 있을 때만.",
+  "number_precision_source": "086",
+  "number_precision_note": "085 측정: '3배→2.87배'는 썸네일 15.4px(1.60음절), '3곳→3곳 중 1곳'은 30.2px(3.11음절). 문헌(Thomas 등 2010)은 정밀 숫자가 더 작게 지각된다고 본다.",
+  "thumb_syllables_target": 7,
+  "thumb_syllables_max": 14,
+  "syllables_per_fixation": 7,
+  "fixation_ms": 250,
+  "fixations_required_formula": "ceil(syllables / syllables_per_fixation)",
+  "first_fixation_payoff_target": 5,
+  "first_fixation_payoff_max": 7,
+  "fixation_note": "106: 고정 시간 200~250ms(Rayner 2009), 우리글 지각 폭 좌 1자·우 6~7자(최소영·고성룡 2009). 고정당 7음절이면 24자는 4고정(1.0초)이다. 목표 7음절(1고정), 허용 14음절(2고정). 판정어·대상은 첫 7음절(목표 5음절) 안에 둔다.",
+  "font_pct_min_scope": "non_critical_only",
+  "critical_font_pct_min": 6.3,
+  "critical_font_pct_note": "114: 5%는 비핵심 텍스트 전용이다. 판정어·대상·핵심 수치는 6.3%(=획 1px, 104의 6.28%) 이상을 쓴다. 5%와 획 1px 하한을 같은 대상에 동시에 걸면 모순이었다(5% 획 = 0.80px).",
+  "num_h_px_scope": "emphasis_numbers_only",
+  "num_h_px_scope_note": "114: num_h_px_min 14px는 강조 숫자 전용. 본문 안 숫자는 폰트 규칙(5~7%)을 따른다.",
+  "num_h_ratio_min_role": "record_only",
+  "num_h_ratio_min_derivation": "미기록 — 1.4의 기준 높이가 규격에 없다. 14px 대비 10px이면 1.4지만 045·075 원문에서 확인하지 못했다(119).",
+  "tail_particle_max": 0,
+  "tail_particle_scope": "thumbnail_text_only",
+  "title_particle_policy": "keep_unless_over_budget",
+  "particle_strip_on_title_over_syllables": 14,
+  "particle_syllable_share_record": 5.7,
+  "tail_particle_note": "122: 판정어 24건 중 14건(58%)이 조사로 끝난다(3곳 중 1곳만·협상 전에·이 항목만). 조사 1음절은 첫 고정 7음절의 14%다. 제목에서는 조사가 18/314음절(5.7%)이지만, 떼면 14음절 초과가 6건에서 1건으로 줄어든다. 썸네일 텍스트만 떼고 제목은 유지한다(문법).",
+  "tail_particle_source": [
+   "122",
+   "106",
+   "107"
+  ],
+  "particle_strip_threshold_source": "title.title_syllables_max",
+  "particle_strip_threshold_note": "125: 14를 두 곳에 적으면 한쪽만 바뀌어 조용히 갈라진다. 값의 출처를 제목 예산으로 못박는다.",
+  "risk_syllable_scope": "font_pct_le_5.0",
+  "risk_syllable_stroke_rule": "two_size_agreement",
+  "risk_syllable_stroke_rule_note": "136: 한 크기에서만 2px 미달인 음절이 13px 후보의 87.8%, 10px 목록의 58.2%였다. 획 판정은 두 크기에서 모두 미달일 때만 성립한다.",
+  "risk_syllable_list_path_trimmed": "fixtures/syllable_risk_10px_confirmed.json",
+  "risk_syllable_count_trimmed": 528,
+  "risk_syllable_sha256_trimmed": "cacd8daa65db4d55aec9dca0973aa6a5f5bf01ebff588cbdf19bf589a61f3d4c",
+  "risk_syllable_list_13px_path": "fixtures/syllable_risk_13px.json",
+  "risk_syllable_13px_count": 46,
+  "risk_syllable_13px_sha256": "df7de5ee76ff17a7d214935b6fe0819e9f33ee8e06cfc0776b2110f577c2eebe",
+  "risk_syllable_13px_note": "136: 가~힣 11,172자 전수 스윕. 13px에서 2px 미달 376자 중 14px에서도 미달인 46자. 두 크기 일치 규칙(risk_syllable_stroke_rule) 적용 결과다.",
+  "risk_syllable_13px_source": [
+   "136"
+  ],
+  "thumb_payload_syllables_min": 3.0,
+  "thumb_payload_syllables_min_note": "138: 판정어가 4음절 상한을 다 쓰면 7-4=3음절만 남는다. 24건 중 8건이 그 상태다. 하한을 3.0으로 두어 \"새 정보가 남아 있는가\"를 검사 가능하게 한다.",
+  "thumb_payload_syllables_min_source": [
+   "138",
+   "126",
+   "106"
+  ],
+  "image_title_congruence": "same_subject_as_title",
+  "image_title_congruence_note": "138: 그림-제목 일치는 선택 확률을 14.2pp 올렸고(996명 실험), 글자-제목 일치는 +2.2pp로 유의하지 않았다. 그림의 주체는 제목의 질의 대상과 같은 것이어야 한다.",
+  "image_title_congruence_source": [
+   "138"
+  ]
+ },
+ "punctuation": {
+  "forbidden_unless_bold": [
+   ".",
+   ",",
+   ":"
+  ],
+  "forbidden": [
+   "ㆍ"
+  ],
+  "replace_with": {
+   "ㆍ": "·"
+  },
+  "question_exclam_max": 1,
+  "mark_ink_px_min": 4,
+  "mark_ink_px_target": 10,
+  "source": [
+   "044"
+  ]
+ },
+ "contrast": {
+  "cr_render_min": 4.5,
+  "cr_render_target": 10.0,
+  "cr_render_metric": "ink_mean@210",
+  "cr_render_percentile": 50,
+  "cr_design_min_median": 4.5,
+  "cr_design_min_p95": 3.0,
+  "cr_design_ring_px_min_master": 100,
+  "polarity_default": "dark_plate_light_text",
+  "bright_plate_allowed": false,
+  "border_color": "#797979",
+  "border_width_px": 2,
+  "card_edge_cr_min": 3.0,
+  "card_edge_cr_target": 4.2,
+  "source": [
+   "043",
+   "047",
+   "039",
+   "040",
+   "036",
+   "032",
+   "001"
+  ],
+  "alpha_lmax_source": "design_ring_110px_master",
+  "alpha_lmax_source_note": "055 P0-2: 글자 박스가 아니라 판정 링에서 최대 휘도를 잰다. 역광 창에서 alpha 0.000 -> 0.418",
+  "alpha_cap": 0.7,
+  "alpha_cap_note": "055 P0-4 / 056 P0-2: 넘으면 스크림이 아니라 프레임 교체",
+  "scrim_feather_pct": {
+   "alpha_below_0_5": 10.0,
+   "alpha_at_or_above_0_5": 20.0
+  },
+  "scrim_feather_pct_source": "054 P0-1/P0-2",
+  "edge_step_dL_max": 0.02,
+  "edge_step_dL_target": 0.01,
+  "edge_step_dL_source": "054 P0-4",
+  "texture_metric": null,
+  "texture_metric_note": "058: 질감 지표는 판정에 쓰지 않는다(90칸 중 1칸만 달라짐). R_com은 미학 점수 전용",
+  "ring_definition": {
+   "ring_px_master_min": 110,
+   "exclude": [
+    "text_box",
+    "outline_width",
+    "2px"
+   ],
+   "exclude_note": "링은 글자 상자 + 외곽선 두께(폰트의 7%) + 2px를 뺀다. 외곽선을 빼지 않으면 흰 획 가장자리가 링에 들어와 상위 5%가 1.00으로 무너진다(064 §2-5).",
+   "applies_to": [
+    "alpha_lmax",
+    "cr_design"
+   ]
+  },
+  "cr_render_p50_min": 3.0,
+  "cr_render_p50_target": 4.5,
+  "cr_render_p50_note": "093: 10px 렌더에서 잉크 픽셀 중앙 대비(p50)는 명목의 30~50%다(명목 5.74:1 → p50 3.04). 몸통(p95)은 명목 그대로라 지표를 p95만 두면 흐린 카드를 놓친다. 명목 10:1이면 p50 4.5가 된다(093 회색 스윕 10.21:1).",
+  "cr_render_p50_source": "093",
+  "cr_render_target_note": "목표 10:1의 근거를 093이 측정으로 붙였다: 명목 10.21:1에서 10px p50이 4.51. 093 초판이 '규격 목표는 8:1'이라고 적은 것은 오기이고, 규격 값은 v1.0부터 10.0이었다.",
+  "card_edge_cr_worst_min": 4.0,
+  "card_edge_cr_worst_target": 4.2,
+  "card_edge_cr_metric": "worst_of_two_page_surfaces",
+  "card_edge_surface_light": "#FFFFFF",
+  "card_edge_surface_dark": "#0F0F0F",
+  "card_edge_surface_source": "9to5Google 2022-10-26 (다크 배경 #0F0F0F 보도). 라이트 #FFFFFF는 백색 페이지 관행값(원문 미확인).",
+  "card_edge_cr_ceiling": 4.38,
+  "card_edge_band_px_210": 2,
+  "card_edge_note": "117: 테두리는 두 테마 배경 중 나쁜 쪽으로 판정한다. 047의 #808080은 흰 배경 3.95·어두운 배경 4.85로 최악 3.95였고 목표 4.0에 0.05 미달했다. #797979는 4.35·4.40(최악 4.35)이고, 단일 회색이 두 배경에서 낼 수 있는 최악값의 상한은 4.38이다. 210 기준 2px이면 JPEG q80 재인코딩 후에도 최악 4.23으로 남는다.",
+  "card_edge_source": [
+   "047",
+   "117"
+  ]
+ },
+ "photo_background": {
+  "outline_pct_of_font": 7.0,
+  "scrim_pct": 67,
+  "cell_map": "4x3",
+  "cell_max_luma": 0.3,
+  "no_box_branch": "사진이면 판정하지 않고 012 셀 지도로 분기",
+  "source": [
+   "003",
+   "012",
+   "031",
+   "036",
+   "039"
+  ]
+ },
+ "color": {
+  "accent_default": "yellow",
+  "accent_secondary": "white",
+  "confusable_pairs": [
+   [
+    "red",
+    "magenta"
+   ],
+   [
+    "yellow",
+    "orange"
+   ]
+  ],
+  "market_rise_color": {
+   "ko": "red",
+   "en": "green"
+  },
+  "market_pair_cr_min": 1.5,
+  "color_only_signal": false,
+  "source": [
+   "008",
+   "027",
+   "028",
+   "029",
+   "099"
+  ],
+  "accent_signal_min_px2": 420,
+  "accent_signal_target_px2": 800,
+  "accent_stroke_px_max_for_signal": 0,
+  "accent_render_dE00_max": 2.3,
+  "accent_render_dE00_target": 1.0,
+  "accent_render_metric": "CIEDE2000, q85 4:2:0 최종 파일",
+  "pair_dE00_render_min": 2.3,
+  "pair_dE00_render_target": 9.0,
+  "render_note": "099: 4:2:0은 휘도를 전해상도로 두고 크로마만 2×2 평균한다. 210×118 판 #101820에서 강조색 획 1px ΔE00 중앙값 15.48, 2~4px 5.46, 6px 1.69(자홍 2.67 초과), 고체 면 30×14(420px²) 6색 전부 2.02 이하. 20×10(200px²)은 빨강 3.03·자홍 3.30으로 넘는다. 그래서 색 신호는 획이 아니라 420px² 이상 면으로만 싣되, 면적은 필요조건이고 색마다 렌더 QC를 한다(40×20 자홍 2.71). 겹침 짝 거리는 렌더 후 9.01~21.90으로 유지된다(색 식별은 살고 색 정체성이 죽는다).",
+  "accent_signal_min_px2_note": "최소 면적은 통과 보장이 아니다. 30×14(420px²)에서 6색 전부 2.02 이하이지만, 40×20(800px²)에서 자홍이 2.71로 다시 넘는다(099 비단조). 면적은 필요조건이고, 색마다 C37 렌더 ΔE00 QC를 따로 한다."
+ },
+ "composition": {
+  "subject_max": 1,
+  "secondary_max": 1,
+  "element_kinds": [
+   2,
+   3
+  ],
+  "face_min_px": 12,
+  "annotation_stroke_px_min": 1.5,
+  "highlight_box_px": [
+   1.5,
+   2.0
+  ],
+  "source": [
+   "019",
+   "025",
+   "024",
+   "097"
+  ],
+  "face_area_max_by_block_h": {
+   "0.20": 0.36,
+   "0.25": 0.316,
+   "0.30": 0.275,
+   "0.35": 0.237,
+   "0.45": 0.17
+  },
+  "face_block_overlap_pct_max": 0.0,
+  "face_px_210_target": 24,
+  "face_layout_side_by_side": {
+   "text_w_pct_max": 55.0,
+   "face_area_max": 0.36
+  },
+  "face_click_lever": false,
+  "face_area_pct_target": [
+   30,
+   40
+  ],
+  "face_area_pct_role": "record_only",
+  "face_source": [
+   "097",
+   "019",
+   "057"
+  ],
+  "face_note": "097: 얼굴 유무·크기는 클릭 레버가 아니다. 채널 내 고정효과 연구는 얼굴 크기 2배에 조회 −0.6%(CI −3.3~+2.1, Hitfactor 2026), 얼굴 유무도 유의하지 않다(Mijnhart 2022 p=0.973). 019의 +1.03은 채널 간 상관이라 교란을 포함한다. face_area_max_by_block_h는 210×118에서 정사각 얼굴 상자가 하단 전폭 블록과 겹치지 않는 최대 면적으로, 블록 높이의 함수다(블록 35%면 23.7%). 30~40% 대역(Wang et al. 2025)은 영상 프레임 기준이라 게이트가 아니라 기록 항목이다.",
+  "face_area_max_by_block_h_role": "record_only",
+  "face_area_max_by_block_h_note": "119: 값 5개만 있고 식이 규격에 없다. 098 원문의 식을 규격에 옮기기 전까지는 기록 전용이며 판정에 쓰지 않는다."
+ },
+ "exposure": {
+  "vertical_9x16_text_y": [
+   0.16,
+   0.84
+  ],
+  "horizontal_16x9_text_y": [
+   0.35,
+   0.65
+  ],
+  "truncated_block_h_min_share": 0.9,
+  "source": [
+   "017"
+  ]
+ },
+ "operations": {
+  "qc_on_final_file": true,
+  "ab_min_days": 14,
+  "ab_variants_max": 2,
+  "ab_report": "전체 기간 추정치 + 95% 구간",
+  "source": [
+   "013",
+   "011",
+   "023",
+   "101",
+   "102",
+   "108",
+   "110",
+   "112",
+   "114"
+  ],
+  "wt_metric": "CTR x AVD (노출당 시청시간)",
+  "wt_target_pct": 5.0,
+  "ctr_avd_break_even": "d = a/(1+a)",
+  "ctr_avd_break_even_table": {
+   "0.05": 4.76,
+   "0.10": 9.09,
+   "0.20": 16.67,
+   "0.30": 23.08
+  },
+  "ctr_avd_balance_max": 1.0,
+  "ctr_only_decision": false,
+  "thumb_moment_sec_max": 60,
+  "thumb_moment_sec_target": 30,
+  "variant_axes_distinct": true,
+  "variant_min_structural": 1,
+  "variant_detect_floor_pct": 10.0,
+  "variant_grade_thresholds": {
+   "structural": 25.0,
+   "mid": 10.0
+  },
+  "variant_axes_forbidden": [
+   "face_presence",
+   "face_size"
+  ],
+  "wt_note": "101: 노출당 시청시간 W = CTR x AVD. CTR이 a% 오르면 손익분기 AVD 하락은 a/(1+a)다(+10% -> 9.09%). YouTube Test & Compare가 CTR이 아니라 시청 시간으로 판정하는 것과 같은 식이다. 011 검정력상 3.6% CTR 차이는 AVD 3.47% 하락이면 사라진다.",
+  "variant_note": "102: 변형 3개는 서로 다른 레버로 만들고 최소 하나는 구조 급(지표 변화율 25% 이상)이어야 한다. 표정·시선·강조색·자간은 레이아웃 고정 후 2차 실험. 얼굴 유무·크기는 축으로 쓰지 않는다(097 채널 내 효과 0).",
+  "thumb_moment_note": "101·002: 썸네일이 보여주는 장면은 본편 60초 이내(목표 30초)에 실제로 나와야 한다. Yang & Netzer 2026: 불일치 벌점은 그 장면이 나오기 전에 집중된다.",
+  "verdict_first_ratio_min": 70,
+  "verdict_first_ratio_target": 90,
+  "em_rule_only_max": 0,
+  "title_audit_note": "108: 제목 세트를 낼 때 apply_106_108.py로 통과율(판정어 ≤7음절, 제목 ≤14음절, 판정어 먼저 비율)을 먼저 확인한다.",
+  "syllable_mode": "pronunciation",
+  "digit_width_gain_target": 20.0,
+  "digit_syllable_gain_expected": 0.0,
+  "verdict_syllables_max": 4,
+  "verdict_share_target": 0.43,
+  "qc_order": [
+   "syllables",
+   "chars",
+   "width_em",
+   "placement"
+  ],
+  "qc_order_note": "114: 앞 단계에서 걸리면 뒤 단계는 계산하지 않는다. 순서는 음절 → 글자 수 → 폭(em) → 배치(겹침).",
+  "spec_pair_conflicts_max": 0,
+  "audit_suite": [
+   "069_paths",
+   "114_pairs",
+   "119_rederive",
+   "125_pairs_extended"
+  ],
+  "audit_suite_note": "119: 세 감사는 층이 다르다 — 경로(069), 값끼리 모순(114), 식→값 재유도(119). 새 값을 넣으면 셋을 모두 돌린다.",
+  "audit_spec_binding": "newest_spec",
+  "audit_spec_binding_note": "123: 재유도 감사(119)가 고정 경로를 읽어 판이 오르면 낡은 정본을 감사하고 있었다. 감사 스크립트는 현행 정본(newest_spec_path)을 읽는다.",
+  "audit_coverage_note": "125: 114의 쌍 감사는 v1.18에서 고른 10쌍이라 v1.19~v1.23의 새 절(라운딩·세로·업로드·조사·판정 화면비)을 보지 않는다. 125가 9쌍을 추가했다.",
+  "variant_detect_floor_note": "133: 10%는 \"이보다 작은 차이는 의미 없다\"는 하한이지 \"이 정도 차이는 잡힌다\"는 보장이 아니다. 4% 기준 10% 상대 차이를 잡으려면 총 78,946 노출이 필요하다. 실제 검출 가능 폭은 노출 수의 함수다(experiment.detectable_lift_model).",
+  "variant_detect_floor_role": "not_a_promise",
+  "variant_detect_floor_source": [
+   "013",
+   "023",
+   "133"
+  ]
+ },
+ "ledger": [
+  {
+   "item": "제목 길이 상한",
+   "v1": "한글 28자 / 영문 43자",
+   "v11": "폭 24em(상한)·22em(목표)",
+   "round": "046"
+  },
+  {
+   "item": "제목 숫자",
+   "v1": "숫자 1개",
+   "v11": "판정 수 ≤1, 근거 수 0",
+   "round": "048"
+  },
+  {
+   "item": "썸네일 글자 폭",
+   "v1": "한 줄 5%에서 24자",
+   "v11": "블록 폭 ≤89%(187px), 여백 8px",
+   "round": "041·049"
+  },
+  {
+   "item": "굵기",
+   "v1": "(규정 없음)",
+   "v11": "Medium 하한, SemiBold~Bold 목표, ExtraBold 금지",
+   "round": "040·041"
+  },
+  {
+   "item": "2줄 행간",
+   "v1": "1.05 이상, 1.15 목표",
+   "v11": "하한 유지, 목표 1.30",
+   "round": "042"
+  },
+  {
+   "item": "숫자 위계",
+   "v1": "(규정 없음)",
+   "v11": "숫자 높이 14px 하한·18px 목표",
+   "round": "045"
+  },
+  {
+   "item": "문장부호",
+   "v1": "(규정 없음)",
+   "v11": "마침표·쉼표·콜론 금지(또는 Bold), ㆍ 금지",
+   "round": "044"
+  },
+  {
+   "item": "테두리 색",
+   "v1": "#808080 이상, 목표 #A0A0A0",
+   "v11": "#808080 2px 고정(양쪽 피드 3:1)",
+   "round": "047(폭 015·038)"
+  },
+  {
+   "item": "대비 판정 지표",
+   "v1": "대비 4.5:1",
+   "v11": "ink_mean@210 판정, v3는 사전 점검(분위수 없음)",
+   "round": "043"
+  },
+  {
+   "item": "극성",
+   "v1": "(규정 없음)",
+   "v11": "어두운 판+흰 글자 기본, 밝은 판 금지",
+   "round": "047"
+  },
+  {
+   "item": "판정 폭",
+   "v1": "210×118",
+   "v11": "210 고정(270·360 참고)",
+   "round": "040"
+  },
+  {
+   "item": "굵기의 역할",
+   "v1": "(규정 없음)",
+   "v11": "획·대비 전용(카운터 아님), 폭 비용 0.0%, ExtraBold 금지",
+   "round": "070"
+  },
+  {
+   "item": "배지 자리",
+   "v1": "(규정 없음)",
+   "v11": "(규정 없음)",
+   "v17": "우하단 40x20 예약 · 같은 줄 블록 폭 147px · 아래 여백 12px",
+   "round": "073·074·075"
+  },
+  {
+   "item": "썸네일 글자 단위",
+   "v1": "24자(공백 포함)",
+   "v11": "24자(공백 포함)",
+   "v17": "19음절(목표 15) · 폭 상한이 실제 판정",
+   "round": "076"
+  },
+  {
+   "item": "제목 폭 계수",
+   "v1": "(글자 수)",
+   "v11": "046 공식(음절·공백·숫자·%·영문 2분류)",
+   "v17": "실측 클래스 평균 + 영문·기호 글자별 표 + 숫자 0.580",
+   "round": "079·080·081"
+  },
+  {
+   "item": "음절 위험",
+   "v1": "(규정 없음)",
+   "v11": "(규정 없음)",
+   "v17": "초성 ㅁ·ㅇ 회피(066)",
+   "v18": "10px 획 2px 미달 1,263자 목록으로 판정(087)"
+  },
+  {
+   "item": "썸네일-제목 겹침",
+   "v1": "(규정 없음)",
+   "v11": "내용어 1개 이하",
+   "v17": "내용어 1개 이하",
+   "v18": "내용어 1개 이하 + 겹침 폭 블록 20% 이하(목표 15%)(085)"
+  },
+  {
+   "item": "숫자 정밀도",
+   "v1": "(규정 없음)",
+   "v11": "(규정 없음)",
+   "v17": "(규정 없음)",
+   "v18": "썸네일 반올림만(086)"
+  },
+  {
+   "item": "판정어 위치",
+   "v1": "(규정 없음)",
+   "v11": "썸네일 또는 제목 앞 11자",
+   "v17": "같음",
+   "v18": "같음",
+   "v19": "판정어 끝 16em 이하(목표 12em) · head11 보조(090)"
+  },
+  {
+   "item": "렌더 대비 지표",
+   "v1": "(규정 없음)",
+   "v11": "ink_mean@210",
+   "v17": "같음",
+   "v18": "같음",
+   "v19": "같음",
+   "v110": "잉크 중앙값 p50 하한 3.0·목표 4.5 추가(093)"
+  },
+  {
+   "item": "한글 폭",
+   "v1": "(규정 없음)",
+   "v11": "0.920em",
+   "v17": "0.922em",
+   "v18": "같음",
+   "v19": "같음",
+   "v110": "전수 0.9199em 확인 · 표 만들지 않음(092)"
+  }
+ ],
+ "spec_version": "1.31",
+ "placement": {
+  "grid": [
+   3,
+   3
+  ],
+  "margin_pct_of_width": 6.7,
+  "margin_px_master": 259,
+  "objective": "min ring_lmax",
+  "subject_avoid": "face_only",
+  "face_pad_pct_of_font": 35.0,
+  "source": [
+   "056",
+   "057",
+   "073",
+   "074",
+   "075"
+  ],
+  "note": "057: 5x5 이득 0.000. 회피 대상은 얼굴, 몸통은 허용(인물 전체 회피는 alpha 0.750)",
+  "corner_reserved": {
+   "w": 40,
+   "h": 20,
+   "inset_desktop": 8,
+   "inset_mobile": 12,
+   "corner": "bottom_right",
+   "source": "074 실측: 배지 상자 38.5x20(5자)·31.6x20(4자) → 안전 예약 40x20. 폰트 12px 고정, 패딩 1px 4px, 반경 4px, bg rgba(0,0,0,0.6)"
+  },
+  "block_w_max_px_when_bottom_row": 147,
+  "block_w_max_px_when_bottom_row_note": "= 썸네일 블록 폭 상한 187px - 예약 40px. 074 실측 38.5를 그대로 빼면 148.5인데, 예약값 40으로 빼야 같은 식 안에서 앞뒤가 맞는다(082까지의 후보값 149는 38.5를 반올림한 38을 쓴 값이라 147로 정정).",
+  "block_w_pct_max_when_bottom_row": 70.0,
+  "block_w_pct_max_when_bottom_row_note": "114: 배지 예약 40px 때문에 하단 행 실질 상한은 147px = 70%다. 89%(text_block_w_pct_max)는 배지 없는 행에만 적용한다. 074 실측 38.5px를 예약값 40으로 빼는 075·082 계산과 같은 식."
+ },
+ "change_log": [
+  {
+   "id": "C1",
+   "field": "contrast.alpha_lmax_source",
+   "from": "명시 없음(박스로 계산)",
+   "to": "design_ring_110px_master",
+   "round": "055",
+   "to_resolved": "design_ring_110px_master"
+  },
+  {
+   "id": "C2",
+   "field": "contrast.alpha_cap",
+   "from": null,
+   "to": 0.7,
+   "round": "055",
+   "to_resolved": 0.7
+  },
+  {
+   "id": "C3",
+   "field": "placement.grid",
+   "from": null,
+   "to": "3x3 자리 탐색 + 얼굴 회피",
+   "round": "056/057",
+   "field_logged_before_fix": "placement.*",
+   "to_resolved": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": "C4",
+   "field": "contrast.texture_metric",
+   "from": null,
+   "to": null,
+   "round": "058",
+   "to_resolved": null
+  },
+  {
+   "id": "C5",
+   "field": "contrast.scrim_feather_pct",
+   "from": 10.0,
+   "to": {
+    "below_0_5": 10.0,
+    "at_or_above_0_5": 20.0
+   },
+   "round": "054",
+   "field_logged_before_fix": "contrast.scrim_feather_pct",
+   "to_resolved": {
+    "alpha_below_0_5": 10.0,
+    "alpha_at_or_above_0_5": 20.0
+   }
+  },
+  {
+   "id": "C6",
+   "field": "contrast.edge_step_dL_max",
+   "from": null,
+   "to": {
+    "max": 0.02,
+    "target": 0.01
+   },
+   "round": "054",
+   "field_logged_before_fix": "contrast.edge_step_dL",
+   "to_resolved": {
+    "edge_step_dL_max": 0.02,
+    "edge_step_dL_target": 0.01
+   },
+   "field_covers": [
+    "contrast.edge_step_dL_max",
+    "contrast.edge_step_dL_target"
+   ]
+  },
+  {
+   "id": "C7",
+   "field": "title_division.scheme_default",
+   "from": null,
+   "to": "A",
+   "round": "061",
+   "to_resolved": "A"
+  },
+  {
+   "id": "C8",
+   "field": "title_division.query_surface",
+   "from": null,
+   "to": "title_or_description (온전한 형태)",
+   "round": "061",
+   "to_resolved": "title_or_description"
+  },
+  {
+   "id": "C9",
+   "field": "title_division.thumb_chars_max",
+   "from": null,
+   "to": {
+    "max": 24,
+    "target": 12
+   },
+   "round": "061",
+   "field_logged_before_fix": "title_division.thumb_chars",
+   "to_resolved": {
+    "thumb_chars_max": 24,
+    "thumb_chars_target": 12
+   },
+   "field_covers": [
+    "title_division.thumb_chars_max",
+    "title_division.thumb_chars_target"
+   ],
+   "superseded_by": "C23",
+   "superseded_note": "C23이 thumb_chars_max 24→19음절, thumb_chars_target 12→15로 값을 바꿨다. C9의 to_resolved는 v1.1 시점 값이다."
+  },
+  {
+   "id": "C10",
+   "field": "title_division.forbidden_marks",
+   "from": null,
+   "to": [
+    "all_caps",
+    "bang_repeat",
+    "exaggeration"
+   ],
+   "round": "060/141805",
+   "to_resolved": [
+    "all_caps",
+    "bang_repeat",
+    "exaggeration"
+   ]
+  },
+  {
+   "id": "C11",
+   "field": "contrast.ring_definition",
+   "from": "상자만 제외",
+   "to": "상자 + 외곽선 두께 + 2px 제외, α와 대비에 같은 링",
+   "round": "064",
+   "to_resolved": {
+    "ring_px_master_min": 110,
+    "exclude": [
+     "text_box",
+     "outline_width",
+     "2px"
+    ],
+    "exclude_note": "링은 글자 상자 + 외곽선 두께(폰트의 7%) + 2px를 뺀다. 외곽선을 빼지 않으면 흰 획 가장자리가 링에 들어와 상위 5%가 1.00으로 무너진다(064 §2-5).",
+    "applies_to": [
+     "alpha_lmax",
+     "cr_design"
+    ]
+   }
+  },
+  {
+   "id": "C12",
+   "field": "counter_rules.avoid_jamo",
+   "from": null,
+   "to": [
+    "ㅁ",
+    "ㅇ (any size)"
+   ],
+   "round": "066/067",
+   "to_resolved": {
+    "list": [
+     "ㅁ",
+     "ㅇ"
+    ],
+    "scope": "any size",
+    "reason": "066/067: 5~10% 전 구간 카운터 0px. ㅁ은 세로획이 210에서 중간 회색으로 흐려 상자가 닫히지 않고 ㅇ은 링이 끊긴다"
+   }
+  },
+  {
+   "id": "C13",
+   "field": "counter_rules.counter_px_210_min",
+   "from": null,
+   "to": {
+    "min": 2,
+    "target": 4
+   },
+   "round": "067",
+   "field_logged_before_fix": "counter_rules.counter_px_210",
+   "to_resolved": {
+    "counter_px_210_min": 2,
+    "counter_px_210_target": 4
+   },
+   "field_covers": [
+    "counter_rules.counter_px_210_min",
+    "counter_rules.counter_px_210_target"
+   ]
+  },
+  {
+   "id": "C14",
+   "field": "counter_rules.double_final_forbidden_as_keyword",
+   "from": null,
+   "to": [
+    "값",
+    "닭"
+   ],
+   "round": "067",
+   "to_resolved": {
+    "list": [
+     "값",
+     "닭"
+    ],
+    "reason": "067: 겹받침은 10%에서도 카운터 2px"
+   }
+  },
+  {
+   "id": "C15",
+   "field": "counter_rules.size_up_rationale",
+   "from": null,
+   "to": "획·잉크 (카운터 아님)",
+   "round": "066/067",
+   "to_resolved": "획 두께·잉크 면적 (카운터 아님). 066/067: 5%->10%에서 카운터 생존 음절 4/6 동일"
+  },
+  {
+   "id": "C16",
+   "field": "counter_rules.measure_weight",
+   "from": null,
+   "to": "SemiBold",
+   "round": "070",
+   "to_resolved": "SemiBold"
+  },
+  {
+   "id": "C17",
+   "field": "counter_rules.weight_effect",
+   "from": null,
+   "to": {
+    "counter_gain": "없음(7% 네 굵기 4/8)",
+    "stroke_gain": "Bold 획 2px",
+    "width_cost_pct_korean": 0.0,
+    "hieut_cost": "희 4px→2px"
+   },
+   "round": "070",
+   "to_resolved": {
+    "counter_gain": "없음 — 7%에서 Regular·SemiBold·Bold·ExtraBold 모두 4/8 (호바값희)",
+    "stroke_gain": "Bold에서 획 2px(8음절 전부). 같은 획을 크기로 얻으려면 9%(폭 8.6%p)",
+    "width_cost_pct_korean": 0.0,
+    "width_cost_note": "한글 음절 전진 폭 0.92em이 네 굵기에서 동일(5% 9.68px·7% 13.51px feed). 041의 문장 단위 0.5%p는 자간·글리프가 섞인 값",
+    "hieut_cost": "희 7%: Regular·SemiBold 4px → Bold·ExtraBold 2px",
+    "rule": "카운터는 굵기로 사지 않는다(문구 단계 C12로 해결). 굵기는 획·대비 전용",
+    "source": [
+     "070"
+    ]
+   }
+  },
+  {
+   "id": "C18",
+   "field": "thumbnail_typography.weight_axis_forbidden",
+   "from": null,
+   "to": [
+    "ExtraBold"
+   ],
+   "round": "070/040",
+   "to_resolved": [
+    "ExtraBold"
+   ],
+   "superseded_by": "C26",
+   "superseded_note": "열거형(weight_axis_forbidden)은 C26에서 상한(weight_axis_max=\"Bold\")으로 대체되었다. 값은 같지만 표현이 달라 키가 없다."
+  },
+  {
+   "id": "C19",
+   "field": "counter_rules.counter_survives_5pct_status",
+   "from": null,
+   "to": "informational",
+   "round": "068",
+   "to_resolved": "informational — 개수 기준. 068 canonical_metric이 폭 기준을 정본으로 정했으므로 이 값으로 판정하지 않는다"
+  },
+  {
+   "id": "C20",
+   "field": "version / covers_rounds",
+   "from": {
+    "version": "1.1",
+    "covers_rounds": "001~049"
+   },
+   "to": {
+    "version": "1.6",
+    "covers_rounds": "001~070"
+   },
+   "round": "071",
+   "to_resolved": {
+    "version": "1.6",
+    "covers_rounds": "001~070"
+   }
+  },
+  {
+   "id": "C21",
+   "field": "change_log[].field / to_resolved",
+   "from": "경로 5건이 실제 키 이름과 달랐다(C3 placement.*, C6 contrast.edge_step_dL, C9 title_division.thumb_chars, C13 counter_rules.counter_px_210, C5 to 키 이름)",
+   "to": "실제 키 경로로 정정 + 모든 항목에 to_resolved(현행 값) 추가",
+   "round": "072",
+   "value_change": false,
+   "note": "값은 바뀌지 않았다. 규칙 값 변경이 아니라 로그 메타데이터 정정이다."
+  },
+  {
+   "id": "C22",
+   "field": "placement.corner_reserved / placement.block_w_max_px_when_bottom_row / thumbnail_typography.edge_margin_px_bottom_min",
+   "from": "(규정 없음: 배지 자리를 규격이 비워두지 않았다)",
+   "to": "배지 자리 예약 40x20(우하단, inset 8/12) · 배지와 같은 줄의 블록 폭 147px · 아래 여백 12px",
+   "round": "073/074/075",
+   "value_change": true,
+   "note": "값 변경이므로 v1.7 회차에서 change_log에 C22로 넣는다. 지금은 제안 상태로만 기록.",
+   "to_resolved": {
+    "corner_reserved": {
+     "w": 40,
+     "h": 20,
+     "inset_desktop": 8,
+     "inset_mobile": 12,
+     "corner": "bottom_right"
+    },
+    "block_w_max_px_when_bottom_row": 147,
+    "edge_margin_px_bottom_min": 12
+   },
+   "field_covers": [
+    "placement.corner_reserved",
+    "placement.block_w_max_px_when_bottom_row",
+    "thumbnail_typography.edge_margin_px_bottom_min"
+   ]
+  },
+  {
+   "id": "C23",
+   "field": "title_division.thumb_chars_unit / thumb_chars_max / thumb_chars_target",
+   "from": "24 (단위 표기 없음 = 공백 포함 글자 수) · 목표 12",
+   "to": "19음절(목표 15음절) · 단위 명시",
+   "round": "076",
+   "value_change": true,
+   "note": "현재 값 24는 공백 포함 글자 수인데 단위 표기가 없다. 검사기(062)는 문자열 길이로 세므로 단위를 못박아야 한다.",
+   "to_resolved": {
+    "thumb_chars_unit": "syllables",
+    "thumb_chars_max": 19,
+    "thumb_chars_target": 15
+   },
+   "field_covers": [
+    "title_division.thumb_chars_unit",
+    "title_division.thumb_chars_max",
+    "title_division.thumb_chars_target"
+   ]
+  },
+  {
+   "id": "C24",
+   "field": "title.em_coefficients",
+   "from": "em_formula 문자열(046): 0.920*음절+0.220*공백+0.521*숫자+0.880*%+0.613*소문자+0.685*대문자",
+   "to": "클래스 평균 계수 dict (079·080 실측)",
+   "round": "079/080",
+   "value_change": true,
+   "note": "062 검사기는 이 키가 생기면 자동으로 읽는다(080에서 구현). 없으면 기존 3분류 유지.",
+   "to_resolved": {
+    "em_coefficients": {
+     "hangul": 0.922,
+     "latin": 0.583,
+     "upper": 0.641,
+     "digit": 0.578,
+     "pct": 0.953,
+     "space": 0.229,
+     "punct": 0.312
+    }
+   },
+   "field_covers": [
+    "title.em_coefficients"
+   ]
+  },
+  {
+   "id": "C25",
+   "field": "title.em_latin_table / title.em_symbol_table / title.em_digit",
+   "from": "C24의 클래스 평균(영문 소문자 0.583 · 대문자 0.641)",
+   "to": "글자별 표 52자 + 기호 17자 + 숫자 0.580 등폭",
+   "round": "081",
+   "value_change": true,
+   "note": "C24(클래스 평균)를 확장. v1.7에서는 C25를 쓰고 C24의 영문·기호 값은 폴백으로만 남긴다.",
+   "to_resolved": {
+    "em_latin_table": {
+     "A": 0.632,
+     "B": 0.674,
+     "C": 0.651,
+     "D": 0.707,
+     "E": 0.608,
+     "F": 0.576,
+     "G": 0.709,
+     "H": 0.749,
+     "I": 0.319,
+     "J": 0.559,
+     "K": 0.675,
+     "L": 0.568,
+     "M": 0.842,
+     "N": 0.742,
+     "O": 0.762,
+     "P": 0.658,
+     "Q": 0.762,
+     "R": 0.669,
+     "S": 0.616,
+     "T": 0.618,
+     "U": 0.74,
+     "V": 0.606,
+     "W": 0.904,
+     "X": 0.611,
+     "Y": 0.566,
+     "Z": 0.61,
+     "a": 0.583,
+     "b": 0.637,
+     "c": 0.522,
+     "d": 0.637,
+     "e": 0.573,
+     "f": 0.359,
+     "g": 0.588,
+     "h": 0.631,
+     "i": 0.296,
+     "j": 0.297,
+     "k": 0.589,
+     "l": 0.306,
+     "m": 0.953,
+     "n": 0.632,
+     "o": 0.62,
+     "p": 0.637,
+     "q": 0.637,
+     "r": 0.423,
+     "s": 0.487,
+     "t": 0.408,
+     "u": 0.629,
+     "v": 0.56,
+     "w": 0.846,
+     "x": 0.544,
+     "y": 0.559,
+     "z": 0.501
+    },
+    "em_symbol_table": {
+     ",": 0.311,
+     ".": 0.311,
+     ":": 0.311,
+     "%": 0.951,
+     "(": 0.367,
+     ")": 0.367,
+     "[": 0.367,
+     "]": 0.367,
+     "·": 0.583,
+     "-": 0.364,
+     "/": 0.389,
+     "~": 0.58,
+     "&": 0.723,
+     "+": 0.58,
+     "=": 0.58,
+     "#": 0.58,
+     "@": 0.99
+    },
+    "em_digit": 0.58
+   },
+   "field_covers": [
+    "title.em_latin_table",
+    "title.em_symbol_table",
+    "title.em_digit"
+   ]
+  },
+  {
+   "id": "C26",
+   "field": "thumbnail_typography.weight_axis_max",
+   "from": "weight_axis_forbidden=[\"ExtraBold\"] (열거형)",
+   "to": "weight_axis_max=\"Bold\" (상한) + 파생 목록 + min 근거 명시",
+   "round": "049/070/040",
+   "value_change": true,
+   "note": "열거형은 Black(900)을 분류하지 못한다. 상한 방식으로 닫는다. weight_axis_min=\"Medium\"의 근거를 040으로 명시(070 미측정).",
+   "to_resolved": {
+    "weight_axis_max": "Bold",
+    "weight_axis_min": "Medium",
+    "weight_axis_forbidden_derived": [
+     "ExtraBold",
+     "Black"
+    ]
+   },
+   "field_covers": [
+    "thumbnail_typography.weight_axis_max",
+    "thumbnail_typography.weight_axis_min",
+    "thumbnail_typography.weight_axis_forbidden_derived"
+   ],
+   "numbering_note": "C22~C25는 pending_proposals(v1.7 후보)에 예약된 번호다. 이 변경은 change_log에 실제로 들어간 다음 번호인 C26을 쓴다.",
+   "order_note": "번호는 C22~C25 뒤지만 기록은 082에서 먼저 됐다. 배열은 번호 순으로 정렬했다.",
+   "numbering_note_resolved": "v1.7에서 C22~C25가 실제 항목으로 들어와 번호 공백이 해소됐다."
+  },
+  {
+   "id": "C27",
+   "field": "thumbnail_typography.risk_syllable_list_path / risk_syllable_count / risk_syllable_rule",
+   "from": "(규정 없음: 음절 위험을 회차별 목록으로만 관리)",
+   "to": "위험 음절 목록 1,263자를 파일로 참조 + 개수·해시 고정 + 판정 규칙",
+   "round": "087",
+   "value_change": true,
+   "note": "087 전수 스윕(11,172자)에서 10px 획 2px 미달 1,263자를 뽑았다. 목록은 회차 폴더 파일이 정본이고 규격은 경로·개수·해시만 갖는다.",
+   "to_resolved": {
+    "risk_syllable_list_path": "087-syllable-sweep/syllable_risk_blacklist.json",
+    "risk_syllable_count": 1263,
+    "risk_syllable_sha256": "3ff047d9b6496aef44365ddd5cf39c1a1374fa44515f1fa736454b13c0d609d1",
+    "risk_syllable_rule": "썸네일 문구에 이 목록의 음절이 하나라도 있으면 보류. 목록은 10px(210px의 4.8%)에서 최소 획 2px 미달인 음절이다."
+   },
+   "field_covers": [
+    "thumbnail_typography.risk_syllable_list_path",
+    "thumbnail_typography.risk_syllable_count",
+    "thumbnail_typography.risk_syllable_sha256",
+    "thumbnail_typography.risk_syllable_rule"
+   ]
+  },
+  {
+   "id": "C28",
+   "field": "title_division.overlap_width_pct_max",
+   "from": "(규정 없음: 겹침은 단어 수로만 셌다)",
+   "to": "겹침 폭 비용 20% 이하 (목표 15%)",
+   "round": "085",
+   "value_change": true,
+   "note": "085: 2음절 단어 15.5% · 두 단어 31.0% · '전세자금대출 수수료' 46.5%. 상한 15%는 '1단어 허용'과 모순되어(2음절 한 단어가 15.5%) 20%로 두고 15%를 목표로 남긴다. 단어 수만 세면 46.5% 사례를 놓친다.",
+   "to_resolved": {
+    "overlap_width_pct_max": 20.0,
+    "overlap_width_pct_target": 15.0
+   },
+   "field_covers": [
+    "title_division.overlap_width_pct_max",
+    "title_division.overlap_width_pct_target"
+   ]
+  },
+  {
+   "id": "C29",
+   "field": "thumbnail_typography.number_precision",
+   "from": "(규정 없음)",
+   "to": "\"round_only\" - 썸네일 숫자는 반올림만, 정밀 숫자는 제목에",
+   "round": "086",
+   "value_change": true,
+   "note": "086: 정밀 숫자는 작게 지각되고(Thomas 등 2010) 확신 신호로 읽힌다(Jerez-Fernandez 등 2014). 썸네일에서는 폭도 비싸다(3배->2.87배 = 1.60음절).",
+   "to_resolved": {
+    "number_precision": "round_only"
+   },
+   "field_covers": [
+    "thumbnail_typography.number_precision"
+   ]
+  },
+  {
+   "id": "C30",
+   "field": "title_division.verdict_end_em_max / verdict_end_em_target / title_head_chars_role",
+   "from": "title_head_chars=11 단일 기준(061)",
+   "to": "판정어 끝 위치 16em 이하(목표 12em) · head11은 보조",
+   "round": "090",
+   "value_change": true,
+   "note": "090: 24건 중 head11이 잡는 것은 45.8%뿐이고, 판정어 끝은 최대 15.06em으로 전부 한 줄 안이었다. 글자 수 대신 폭으로 판정한다. 한 줄 폭 22.4em은 미실측 가정이라 결론이 그 값에 민감하지 않도록 15em을 하한으로 잡았다.",
+   "to_resolved": {
+    "verdict_end_em_max": 16.0,
+    "verdict_end_em_target": 12.0,
+    "title_head_chars_role": "secondary"
+   },
+   "field_covers": [
+    "title_division.verdict_end_em_max",
+    "title_division.verdict_end_em_target",
+    "title_division.title_head_chars_role"
+   ]
+  },
+  {
+   "id": "C31",
+   "field": "contrast.cr_render_p50_min / cr_render_p50_target / cr_render_percentile",
+   "from": "렌더 지표는 ink_mean@210 하나, cr_render_percentile=null",
+   "to": "렌더 p50 지표 추가(하한 3.0, 목표 4.5), percentile=50",
+   "round": "093",
+   "value_change": true,
+   "note": "093: 10px 렌더에서 잉크 중앙 대비는 명목의 30~50%(명목 5.74 -> p50 3.04). p95는 명목 그대로라 p95만 보면 흐린 카드를 놓친다. 명목 10:1이면 p50 4.5(093 스윕 10.21:1). 093 초판의 '규격 목표 8:1'은 오기이며 규격 값은 계속 10.0이다.",
+   "to_resolved": {
+    "cr_render_p50_min": 3.0,
+    "cr_render_p50_target": 4.5,
+    "cr_render_percentile": 50
+   },
+   "field_covers": [
+    "contrast.cr_render_p50_min",
+    "contrast.cr_render_p50_target",
+    "contrast.cr_render_percentile"
+   ]
+  },
+  {
+   "id": "C32",
+   "field": "title.hangul_fixed_width_measured / title.hangul_width_note",
+   "from": "한글 계수 0.922em 단일값(079·080 표본 측정)",
+   "to": "전수 측정값 0.9199em 기록 + 글자별 표를 만들지 않는다는 규칙(계수 0.922 유지)",
+   "round": "092",
+   "value_change": false,
+   "note": "092: 11,172자 전수 전진 폭이 모두 0.9199em(표준편차 0.0000). 영문(C25)과 달리 한글은 글자별 표가 불필요하다. 0.922는 0.2% 과대이며 방향이 보수적이라 값을 바꾸지 않는다.",
+   "to_resolved": {
+    "hangul_fixed_width_measured": 0.9199
+   },
+   "field_covers": [
+    "title.hangul_fixed_width_measured"
+   ]
+  },
+  {
+   "id": "C33",
+   "field": "composition.face_area_max_by_block_h / face_block_overlap_pct_max",
+   "from": "얼굴 배치 규칙 없음(face_min_px 12px만, 019)",
+   "to": "하단 블록 높이별 얼굴 면적 상한 표 + 얼굴·블록 겹침 0",
+   "round": "097",
+   "value_change": true,
+   "note": "097: 210×118에서 정사각 얼굴 상자는 면적의 제곱근만큼 한 변을 먹는다(30%=86.2px=프레임 높이 73%). 하단 전폭 블록 35%면 남는 높이가 76.7px이라 얼굴 상한 23.7%, 45%면 17.0%다. 30% 얼굴+35% 블록은 3.31%p 겹친다. 좌우 분할이면 텍스트 폭 55%에서 36.0%까지 가능하다.",
+   "to_resolved": {
+    "face_area_max_by_block_h": {
+     "0.20": 0.36,
+     "0.25": 0.316,
+     "0.30": 0.275,
+     "0.35": 0.237,
+     "0.45": 0.17
+    },
+    "face_block_overlap_pct_max": 0.0
+   },
+   "field_covers": [
+    "composition.face_area_max_by_block_h",
+    "composition.face_block_overlap_pct_max"
+   ]
+  },
+  {
+   "id": "C34",
+   "field": "composition.face_px_210_target / face_layout_side_by_side",
+   "from": "얼굴 최소 12px만(019)",
+   "to": "얼굴 목표 24px + 좌우 분할 조건(텍스트 폭 55% 이하, 얼굴 36.0% 이하)",
+   "round": "097",
+   "value_change": true,
+   "note": "24px 목표는 우리가 정한 값이다(측정 아님). 30% 얼굴 86.2px의 약 28%로, 얼굴로 읽히는 최소선을 잡은 것이다. 좌우 분할 조건은 097 §4-C 계산에서 나왔다(텍스트 폭 55% → 얼굴 열 94.5px → 36.0%).",
+   "to_resolved": {
+    "face_px_210_target": 24,
+    "face_layout_side_by_side": {
+     "text_w_pct_max": 55.0,
+     "face_area_max": 0.36
+    }
+   },
+   "field_covers": [
+    "composition.face_px_210_target",
+    "composition.face_layout_side_by_side"
+   ]
+  },
+  {
+   "id": "C35",
+   "field": "composition.face_click_lever / face_area_pct_target / face_area_pct_role",
+   "from": "얼굴 양(+) 계수 +1.03(019, 셀럽 얼굴)",
+   "to": "얼굴은 클릭 레버가 아님(click_lever=false) · 면적 대역 30~40%는 기록용(게이트 아님)",
+   "round": "097",
+   "value_change": false,
+   "note": "097: 채널을 고정하면 얼굴 효과가 사라진다. 019의 +1.03은 채널 간 상관이라 채널·니치 교란을 포함한다. Wang et al. 2025의 30~40%는 영상 프레임 값이고 썸네일 최적값으로 검증되지 않았으므로 게이트가 아니라 기록 항목으로 둔다. 019의 계수는 폐기하지 않고 '어떤 얼굴을 쓸 것인가'의 참고값으로만 남긴다.",
+   "to_resolved": {
+    "face_click_lever": false,
+    "face_area_pct_target": [
+     30,
+     40
+    ],
+    "face_area_pct_role": "record_only"
+   },
+   "field_covers": [
+    "composition.face_click_lever",
+    "composition.face_area_pct_target",
+    "composition.face_area_pct_role"
+   ]
+  },
+  {
+   "id": "C36",
+   "field": "color.accent_signal_min_px2 / accent_signal_target_px2 / accent_stroke_px_max_for_signal",
+   "from": "색 신호의 최소 면적·획 규칙 없음(008 겹침 짝만)",
+   "to": "색 신호는 420px² 이상 면(목표 800px²) · 획 두께 상한 0(색 신호용 획 금지)",
+   "round": "099",
+   "value_change": true,
+   "note": "099 E: q85 4:2:0에서 고체 면 30×14(420px²)는 6색 전부 ΔE00 2.02 이하, 20×10(200px²)은 빨강 3.03·자홍 3.30으로 넘는다. 가는 획은 2~4px 중앙값 5.46으로 전부 초과. 단 40×20 자홍이 2.71로 다시 넘으므로 면적은 필요조건이고 색별 C37 QC가 함께 필요하다.",
+   "to_resolved": {
+    "accent_signal_min_px2": 420,
+    "accent_signal_target_px2": 800,
+    "accent_stroke_px_max_for_signal": 0,
+    "accent_signal_min_px2_note": "최소 면적은 통과 보장이 아니다. 30×14(420px²)에서 6색 전부 2.02 이하이지만, 40×20(800px²)에서 자홍이 2.71로 다시 넘는다(099 비단조). 면적은 필요조건이고, 색마다 C37 렌더 ΔE00 QC를 따로 한다."
+   },
+   "field_covers": [
+    "color.accent_signal_min_px2",
+    "color.accent_signal_target_px2",
+    "color.accent_stroke_px_max_for_signal",
+    "color.accent_signal_min_px2_note"
+   ]
+  },
+  {
+   "id": "C37",
+   "field": "color.accent_render_dE00_max / accent_render_dE00_target / accent_render_metric",
+   "from": "색 QC는 설계 색상각(008)만, 렌더 지표 없음",
+   "to": "렌더 ΔE00 지표 추가(하한 ≤2.3, 목표 ≤1.0), 최종 파일 q85 4:2:0 기준",
+   "round": "099",
+   "value_change": true,
+   "note": "013은 휘도 대비만 쟀다(재인코딩 병목 아님). 099 C: 1px 획 ΔE00 중앙값 15.48, 2~4px 5.46, 6px 1.69(자홍 2.67). 임계 2.3은 ΔEab 유래 값이라 ΔE00에 보수적으로 적용한다(2025 리뷰의 JND 오용 경고).",
+   "to_resolved": {
+    "accent_render_dE00_max": 2.3,
+    "accent_render_dE00_target": 1.0,
+    "accent_render_metric": "CIEDE2000, q85 4:2:0 최종 파일"
+   },
+   "field_covers": [
+    "color.accent_render_dE00_max",
+    "color.accent_render_dE00_target",
+    "color.accent_render_metric"
+   ]
+  },
+  {
+   "id": "C38",
+   "field": "color.pair_dE00_render_min / pair_dE00_render_target",
+   "from": "겹침 짝 거리는 설계 색상각(14.6°·14.8°)만",
+   "to": "겹침 짝 거리를 렌더 ΔE00로도 건다(하한 ≥2.3, 목표 ≥9.0)",
+   "round": "099",
+   "value_change": false,
+   "note": "099 D: 렌더 후 짝 거리는 9.01~21.90으로 설계(10.35·22.13)와 큰 차이가 없다. 두 색이 서로 다른 방향으로 틀어져 거리는 유지되므로 008의 금지 규칙은 그대로 유효하다. 값 변경이 아니라 렌더 기준을 함께 기록하는 항목.",
+   "to_resolved": {
+    "pair_dE00_render_min": 2.3,
+    "pair_dE00_render_target": 9.0
+   },
+   "field_covers": [
+    "color.pair_dE00_render_min",
+    "color.pair_dE00_render_target"
+   ]
+  },
+  {
+   "id": "C39",
+   "field": "operations.wt_metric / wt_target_pct / ctr_avd_break_even / ctr_avd_break_even_table / ctr_avd_balance_max / ctr_only_decision",
+   "from": "A/B 판정 지표 규정 없음(ab_report·ab_min_days만)",
+   "to": "판정은 W = CTR x AVD · 손익분기 d = a/(1+a) · CTR 단독 판정 금지",
+   "round": "101",
+   "value_change": true,
+   "note": "101: Yang & Netzer 2026의 click-watchtime tradeoff와 YouTube가 Test & Compare에서 시청 시간을 반환하는 이유가 같은 식이다. CTR +10%는 AVD 9.09% 하락에서 상쇄되고, 011의 3.6% 차이는 AVD 3.47%면 사라진다.",
+   "to_resolved": {
+    "wt_metric": "CTR x AVD (노출당 시청시간)",
+    "wt_target_pct": 5.0,
+    "ctr_avd_break_even": "d = a/(1+a)",
+    "ctr_avd_break_even_table": {
+     "0.05": 4.76,
+     "0.10": 9.09,
+     "0.20": 16.67,
+     "0.30": 23.08
+    },
+    "ctr_avd_balance_max": 1.0,
+    "ctr_only_decision": false
+   },
+   "field_covers": [
+    "operations.wt_metric",
+    "operations.wt_target_pct",
+    "operations.ctr_avd_break_even",
+    "operations.ctr_avd_break_even_table",
+    "operations.ctr_avd_balance_max",
+    "operations.ctr_only_decision"
+   ]
+  },
+  {
+   "id": "C40",
+   "field": "operations.thumb_moment_sec_max / thumb_moment_sec_target / thumb_moment_note",
+   "from": "판정 문장 위치만 규정(002: 본편 60초 안)",
+   "to": "썸네일 장면 위치를 60초 이내(목표 30초)로 규정",
+   "round": "101",
+   "value_change": true,
+   "note": "101: Yang & Netzer 2026에서 이탈 벌점은 '썸네일이 보여준 장면이 나오기 전'에 집중되고 그 뒤에는 사라진다. 002의 판정 문장 규칙과 같은 구간이라 두 규칙을 같은 값으로 묶는다.",
+   "to_resolved": {
+    "thumb_moment_sec_max": 60,
+    "thumb_moment_sec_target": 30
+   },
+   "field_covers": [
+    "operations.thumb_moment_sec_max",
+    "operations.thumb_moment_sec_target"
+   ]
+  },
+  {
+   "id": "C41",
+   "field": "operations.variant_axes_distinct / variant_min_structural / variant_detect_floor_pct / variant_grade_thresholds / variant_axes_forbidden",
+   "from": "변형 수(3)와 최소 기간만 규정",
+   "to": "변형은 서로 다른 레버 · 구조 급 1개 이상 · 검출 하한 10% · 얼굴 축 금지",
+   "round": "102",
+   "value_change": true,
+   "note": "102: 레버별 지표 변화율을 계산했다. 글자 크기 5%->7% +40.0%, 글자 수 24->12자 -50.0%, 스크림 0.5->0.7 대비 +42.9%, 굵기 Medium->Bold +29.8%, 얼굴 면적 0->30% 0(097). 25%/10% 기준은 우리가 정한 값(측정 아님).",
+   "to_resolved": {
+    "variant_axes_distinct": true,
+    "variant_min_structural": 1,
+    "variant_detect_floor_pct": 10.0,
+    "variant_grade_thresholds": {
+     "structural": 25.0,
+     "mid": 10.0
+    },
+    "variant_axes_forbidden": [
+     "face_presence",
+     "face_size"
+    ]
+   },
+   "field_covers": [
+    "operations.variant_axes_distinct",
+    "operations.variant_min_structural",
+    "operations.variant_detect_floor_pct",
+    "operations.variant_grade_thresholds",
+    "operations.variant_axes_forbidden"
+   ]
+  },
+  {
+   "id": "C42",
+   "field": "judge.px_floor_scaling / min_width_for_1px_stroke_at_7pct / font_pct_required_formula / font_pct_required_examples / scaling_note",
+   "from": "px 하한을 210x118 고정값으로만 규정",
+   "to": "px 하한을 s=W/210로 스케일 · 7%가 1px을 보장하는 최소 폭 188.3px · 필요 % 공식",
+   "round": "104",
+   "value_change": true,
+   "note": "104: 폰트 7%에서 획 = 0.135 x 0.07 x h. 160px 카드에서 0.85px(1px 미달), 180px 0.96px, 188px 1.00px, 210px 1.12px. 필요 % = 100/(0.135 x h)로 160->8.24%, 180->7.32%, 210->6.28%. 고정 하한은 큰 카드에서 상대적으로 가벼워진다(12px 얼굴 = 210에서 5.71%, 360에서 3.33%).",
+   "to_resolved": {
+    "px_floor_scaling": "s = W/210",
+    "min_width_for_1px_stroke_at_7pct": 188.3,
+    "font_pct_required_formula": "100/(stroke_over_em * h)  [Bold 13.5%em, h = 118*W/210]",
+    "font_pct_required_examples": {
+     "160": 8.24,
+     "180": 7.32,
+     "188": 7.01,
+     "210": 6.28,
+     "270": 4.88,
+     "360": 3.66
+    }
+   },
+   "field_covers": [
+    "judge.px_floor_scaling",
+    "judge.min_width_for_1px_stroke_at_7pct",
+    "judge.font_pct_required_formula",
+    "judge.font_pct_required_examples"
+   ]
+  },
+  {
+   "id": "C43",
+   "field": "counter_rules.stroke_guarantee_note",
+   "from": "5% 하한을 '위험 구간'으로만 서술(007·070)",
+   "to": "5%는 어떤 폭에서도 획 1px을 보장하지 않는다고 명시",
+   "round": "104",
+   "value_change": false,
+   "note": "104: 210x118 Bold 13.5%em에서 5% 폰트의 획은 0.80px다. 값 변경이 아니라 하한의 지위를 문장으로 고정한 항목(최소 허용 vs 판독 보장).",
+   "to_resolved": {
+    "stroke_guarantee_note": "104: 폰트 5% 하한은 어떤 카드 폭에서도 획 1px을 보장하지 않는다(210에서 0.80px, Bold 13.5%em). 5%는 최소 허용이고, 판독 보장은 7%(W>=188.3px)부터다."
+   },
+   "field_covers": [
+    "counter_rules.stroke_guarantee_note"
+   ]
+  },
+  {
+   "id": "C44",
+   "field": "thumbnail_typography.thumb_syllables_target / thumb_syllables_max / syllables_per_fixation / fixation_ms / fixations_required_formula / first_fixation_payoff_target / first_fixation_payoff_max / fixation_note",
+   "from": "썸네일 글자 예산은 글자 수 상한(24자)만",
+   "to": "음절 목표 7 · 허용 14 · 고정당 7음절 · 고정 250ms · 첫 고정 이득 위치 7(목표 5)",
+   "round": "106",
+   "value_change": true,
+   "note": "106: 우리글 지각 폭은 고정 좌 1자·우 6~7자(최소영·고성룡 2009)로 영어의 절반이다. 24자는 4고정=1.0초를 전제하고, 0.5초 응시면 앞 14음절까지만 읽힌다. 글자 수 상한은 유지하되 목표를 음절 7로 내린다.",
+   "to_resolved": {
+    "thumb_syllables_target": 7,
+    "thumb_syllables_max": 14,
+    "syllables_per_fixation": 7,
+    "fixation_ms": 250,
+    "fixations_required_formula": "ceil(syllables / syllables_per_fixation)",
+    "first_fixation_payoff_target": 5,
+    "first_fixation_payoff_max": 7
+   },
+   "field_covers": [
+    "thumbnail_typography.thumb_syllables_target",
+    "thumbnail_typography.thumb_syllables_max",
+    "thumbnail_typography.syllables_per_fixation",
+    "thumbnail_typography.fixation_ms",
+    "thumbnail_typography.fixations_required_formula",
+    "thumbnail_typography.first_fixation_payoff_target",
+    "thumbnail_typography.first_fixation_payoff_max"
+   ]
+  },
+  {
+   "id": "C45",
+   "field": "title.first_fixation_payoff_max / first_fixation_payoff_target / first_fixation_note",
+   "from": "제목 판정어 위치는 폭 기준만(16em, 목표 12em)",
+   "to": "음절 기준 추가(앞 7음절, 목표 5)",
+   "round": "106",
+   "value_change": true,
+   "note": "106: 7음절 = 7x0.922em = 6.45em이라 12em 목표보다 엄격하다. 폭 규칙과 음절 규칙은 대체가 아니라 병행이며, 둘 다 통과해야 한다.",
+   "to_resolved": {
+    "first_fixation_payoff_max": 7,
+    "first_fixation_payoff_target": 5
+   },
+   "field_covers": [
+    "title.first_fixation_payoff_max",
+    "title.first_fixation_payoff_target"
+   ]
+  },
+  {
+   "id": "C46",
+   "field": "title.verdict_first_default / title_syllables_max / title_syllables_target / verdict_first_note",
+   "from": "제목 어순 규정 없음(판정어 창만)",
+   "to": "판정어 먼저 기본 · 제목 14음절 이하(목표 10)",
+   "round": "108",
+   "value_change": true,
+   "note": "108: 090 표본에서 판정어 먼저 9/9가 ≤7음절을 통과했고 질의어 먼저는 5/15였다. 제목 14음절 초과는 13/24로, 어순을 바꿔도 해결되지 않는 유일한 항목이다.",
+   "to_resolved": {
+    "verdict_first_default": true,
+    "title_syllables_max": 14,
+    "title_syllables_target": 10
+   },
+   "field_covers": [
+    "title.verdict_first_default",
+    "title.title_syllables_max",
+    "title.title_syllables_target"
+   ]
+  },
+  {
+   "id": "C47",
+   "field": "title_division.em_rule_role / em_rule_note / operations.verdict_first_ratio_min / verdict_first_ratio_target / em_rule_only_max",
+   "from": "16em 판정어 창을 판정 기준으로 사용",
+   "to": "16em은 필요조건 · 판정은 음절 규칙 · 판정어 먼저 비율 70%(목표 90%) · 16em만 통과한 제목 0",
+   "round": "108",
+   "value_change": true,
+   "note": "108: 16em은 표본 24/24를 통과시켰고 음절 규칙은 10건을 걸렀다. 090 표본의 판정어 먼저 비율은 9/24=37.5%로 새 하한 70%에 못 미친다(규칙이 실무를 바꿔야 한다는 뜻).",
+   "to_resolved": {
+    "em_rule_role": "necessary_not_sufficient",
+    "verdict_first_ratio_min": 70,
+    "verdict_first_ratio_target": 90,
+    "em_rule_only_max": 0
+   },
+   "field_covers": [
+    "title_division.em_rule_role",
+    "operations.verdict_first_ratio_min",
+    "operations.verdict_first_ratio_target",
+    "operations.em_rule_only_max"
+   ]
+  },
+  {
+   "id": "C48",
+   "field": "title.syllable_counting / syllable_counting_note / digit_role / digit_role_note / operations.syllable_mode",
+   "from": "음절 계산 방식 규정 없음(글자 수 근사)",
+   "to": "발음 음절로 계산 · 숫자는 폭 전용(음절 절감 기대값 0)",
+   "round": "110",
+   "value_change": true,
+   "note": "110: 10쌍 계산에서 숫자 표기의 평균 폭 절감은 21.5%, 음절 절감은 0.00개였다. \"2026년\"을 글자 수로 세면 5음절, 발음은 6음절이다.",
+   "to_resolved": {
+    "syllable_counting": "pronunciation",
+    "digit_role": "width_only",
+    "syllable_mode": "pronunciation"
+   },
+   "field_covers": [
+    "title.syllable_counting",
+    "title.digit_role",
+    "operations.syllable_mode"
+   ]
+  },
+  {
+   "id": "C49",
+   "field": "title.hangul_numeral_max_syllables / hangul_numeral_exceptions / hangul_numeral_note / arabic_preferred_for / operations.digit_width_gain_target / digit_syllable_gain_expected",
+   "from": "숫자 표기 규칙은 '숫자 1개'만(005·086)",
+   "to": "1~2음절 수사는 한글 · %·연도·3자리 이상은 아라비아 · 폭 절감 목표 20%",
+   "round": "110",
+   "value_change": true,
+   "note": "110: \"백만\"이 \"100만\"보다 44.4% 좁고 \"열 곳\"이 \"10곳\"보다 0.4% 좁다. 반대로 \"30%\"는 \"삼십 퍼센트\"의 44% 폭, \"2026년\"은 \"이천이십육 년\"의 56% 폭이다.",
+   "to_resolved": {
+    "hangul_numeral_max_syllables": 2,
+    "arabic_preferred_for": [
+     "percent",
+     "year",
+     "three_or_more_digits",
+     "large_units"
+    ],
+    "digit_width_gain_target": 20.0,
+    "digit_syllable_gain_expected": 0.0
+   },
+   "field_covers": [
+    "title.hangul_numeral_max_syllables",
+    "title.arabic_preferred_for",
+    "operations.digit_width_gain_target",
+    "operations.digit_syllable_gain_expected"
+   ]
+  },
+  {
+   "id": "C50",
+   "field": "title.verdict_syllables_max / verdict_syllables_target / first_fixation_subject_min_syllables / verdict_share_max / verdict_share_target / verdict_avg_max / verdict_avg_target / verdict_length_note",
+   "from": "판정어 길이 규정 없음(첫 7음절 위치만)",
+   "to": "판정어 4음절 이하(목표 3) · 첫 고정에 대상 2음절 이상 · 판정어 몫 상한 0.71(목표 0.43) · 세트 평균 4(목표 3.5)",
+   "round": "112",
+   "value_change": true,
+   "note": "112: 090 판정어 평균 3.67음절, 4음절 초과 5/24. 6음절 판정어는 첫 고정에서 대상이 1음절만 남고 7음절은 0이다. 축약은 수식 구조 -> 단위 -> 숫자 유지 순서.",
+   "to_resolved": {
+    "verdict_syllables_max": 4,
+    "verdict_syllables_target": 3,
+    "first_fixation_subject_min_syllables": 2,
+    "verdict_share_max": 0.71,
+    "verdict_share_target": 0.43,
+    "verdict_avg_max": 4.0,
+    "verdict_avg_target": 3.5
+   },
+   "field_covers": [
+    "title.verdict_syllables_max",
+    "title.verdict_syllables_target",
+    "title.first_fixation_subject_min_syllables",
+    "title.verdict_share_max",
+    "title.verdict_share_target",
+    "title.verdict_avg_max",
+    "title.verdict_avg_target"
+   ]
+  },
+  {
+   "id": "C51",
+   "field": "thumbnail_typography.font_pct_min_scope / critical_font_pct_min / critical_font_pct_note",
+   "from": "font_pct_min 5%가 모든 텍스트의 하한(획 1px과 모순)",
+   "to": "5%는 비핵심 전용 · 핵심 텍스트 6.3% 이상",
+   "round": "114",
+   "value_change": true,
+   "note": "114: 5% 폰트의 Bold 획은 0.80px로 stroke_px_210_min 1px에 미달한다. 1px을 지키려면 6.28%(104) 이상 필요. 값(5.0)은 유지하고 적용 범위를 나눴다.",
+   "to_resolved": {
+    "font_pct_min_scope": "non_critical_only",
+    "critical_font_pct_min": 6.3
+   },
+   "field_covers": [
+    "thumbnail_typography.font_pct_min_scope",
+    "thumbnail_typography.critical_font_pct_min"
+   ]
+  },
+  {
+   "id": "C52",
+   "field": "thumbnail_typography.num_h_px_scope / num_h_px_scope_note",
+   "from": "num_h_px_min 14px의 적용 범위 없음(폰트 7%와 모순)",
+   "to": "강조 숫자 전용으로 범위 한정",
+   "round": "114",
+   "value_change": false,
+   "note": "114: 7% 폰트는 8.26px인데 num_h_px_min은 14px이다. 045·075의 값은 강조 숫자용이므로 범위를 명시했다(값 변경 없음).",
+   "to_resolved": {
+    "num_h_px_scope": "emphasis_numbers_only"
+   },
+   "field_covers": [
+    "thumbnail_typography.num_h_px_scope"
+   ]
+  },
+  {
+   "id": "C53",
+   "field": "operations.qc_order / qc_order_note / title_division.char_rule_role / placement.block_w_pct_max_when_bottom_row / spec_pair_conflicts_max",
+   "from": "규칙 간 우선순위 없음(음절·글자수·폭이 동시에 하한으로 읽힘)",
+   "to": "QC 순서 명시(음절→글자수→폭→배치) · 글자 수 규칙은 라틴·숫자 전용 · 하단 행 70%",
+   "round": "114",
+   "value_change": true,
+   "note": "114: 한글 19자 = 19음절이라 음절 규칙이 먼저 걸리고, 하단 행은 배지 예약 40px 때문에 147px(70%)이 상한이다. 규격 쌍 감사의 모순 수 목표를 0으로 둔다.",
+   "to_resolved": {
+    "qc_order": [
+     "syllables",
+     "chars",
+     "width_em",
+     "placement"
+    ],
+    "char_rule_role": "latin_digit_only",
+    "block_w_pct_max_when_bottom_row": 70.0,
+    "spec_pair_conflicts_max": 0
+   },
+   "field_covers": [
+    "operations.qc_order",
+    "title_division.char_rule_role",
+    "placement.block_w_pct_max_when_bottom_row",
+    "operations.spec_pair_conflicts_max"
+   ]
+  },
+  {
+   "id": "C54",
+   "field": "title_alignment (신규 절)",
+   "from": "정렬 규칙 없음 — 두 줄 배치에서 둘째 줄 시작점 이동을 관리하지 않음",
+   "to": "두 줄 이상 좌측 정렬 기본 · 가운데는 균형 0.83 이상만 · 우측 금지 · line_start_shift ≤ 8px",
+   "round": "116",
+   "value_change": true,
+   "note": "116: 210×118·폰트 7%에서 12/12=0px, 14/10=15.2px, 15/9=22.8px, 18/6=45.7px. 이동을 여백 8px 이하로 두려면 균형 0.825 이상이 필요하다.",
+   "to_resolved": {
+    "line_align_default": "left",
+    "line_align_center_min_balance": 0.83,
+    "line_start_shift_px_max": 8.0,
+    "right_align_allowed": false
+   },
+   "field_covers": [
+    "title_alignment.line_align_default",
+    "title_alignment.line_align_center_min_balance",
+    "title_alignment.line_start_shift_px_max",
+    "title_alignment.right_align_allowed"
+   ]
+  },
+  {
+   "id": "C55",
+   "field": "contrast.border_color",
+   "from": "#808080 (047)",
+   "to": "#797979",
+   "round": "117",
+   "value_change": true,
+   "note": "117: 047의 3.95·4.85는 재계산과 일치한다. 다만 최악값 3.95가 목표 4.0에 미달이었다. #797979는 4.35·4.40으로 최악 4.35.",
+   "to_resolved": {
+    "border_color": "#797979"
+   },
+   "field_covers": [
+    "contrast.border_color"
+   ]
+  },
+  {
+   "id": "C56",
+   "field": "contrast.card_edge_cr_target / card_edge_cr_worst_min / card_edge_cr_worst_target / card_edge_cr_metric / card_edge_surface_light / card_edge_surface_dark / card_edge_cr_ceiling / card_edge_band_px_210",
+   "from": "목표 4.0이 #808080의 3.95에서 유도돼 달성 불가 · 배경 표면 미기록 · 최악값 지표 없음",
+   "to": "하한 4.0 · 목표 4.2 · 지표는 두 표면 중 나쁜 쪽 · 상한 4.38 기록",
+   "round": "117",
+   "value_change": true,
+   "note": "117: 단일 회색의 최악값 상한은 두 표면에서 4.38(sRGB 120.6)이고 #797979가 4.35로 그에 붙는다. 목표 4.2는 상한의 96%이며, JPEG q80 2px 실측 최악은 4.23이다.",
+   "to_resolved": {
+    "card_edge_cr_target": 4.2,
+    "card_edge_cr_worst_min": 4.0,
+    "card_edge_cr_worst_target": 4.2,
+    "card_edge_cr_metric": "worst_of_two_page_surfaces",
+    "card_edge_cr_ceiling": 4.38,
+    "card_edge_band_px_210": 2
+   },
+   "field_covers": [
+    "contrast.card_edge_cr_target",
+    "contrast.card_edge_cr_worst_min",
+    "contrast.card_edge_cr_worst_target",
+    "contrast.card_edge_cr_metric",
+    "contrast.card_edge_cr_ceiling",
+    "contrast.card_edge_band_px_210"
+   ]
+  },
+  {
+   "id": "C57",
+   "field": "title.em_formula / title.em_formula_role / title.em_formula_note",
+   "from": "em_formula 문자열이 079·080 이전 계수(0.920/0.220/0.521/0.880/0.613/0.685)를 그대로 유지",
+   "to": "현행 계수(0.922/0.229/0.578/0.953/0.583/0.641)로 교체 · 표시 전용 표기",
+   "round": "119",
+   "value_change": true,
+   "note": "119 재유도: '수수료 3배 100%'에서 문자열 7.084em vs 계수 표 7.411em. 8.4% 차이. 검사기는 em_coefficients만 봐서 이 문자열을 아무도 검사하지 않았다.",
+   "to_resolved": {
+    "em_formula_role": "display_only"
+   },
+   "field_covers": [
+    "title.em_formula",
+    "title.em_formula_role"
+   ]
+  },
+  {
+   "id": "C58",
+   "field": "thumbnail_typography.num_h_ratio_min_role / num_h_ratio_min_derivation",
+   "from": "num_h_ratio_min 1.4의 정의·기준 높이 미기록",
+   "to": "기록 전용으로 내리고 미기록 사실을 명시",
+   "round": "119",
+   "value_change": false,
+   "note": "119: 14px가 어떤 높이의 1.4배인지 규격에 없다. 값을 지우지 않고 역할만 낮춘다(값 변경 없음).",
+   "to_resolved": {
+    "num_h_ratio_min_role": "record_only"
+   },
+   "field_covers": [
+    "thumbnail_typography.num_h_ratio_min_role"
+   ]
+  },
+  {
+   "id": "C59",
+   "field": "composition.face_area_max_by_block_h_role / face_area_max_by_block_h_note",
+   "from": "face_area_max_by_block_h 5개 값만 있고 식·출처 없음",
+   "to": "기록 전용으로 내리고 098 식 이관을 후속으로 명시",
+   "round": "119",
+   "value_change": false,
+   "note": "119: 0.20→0.36 … 0.45→0.17의 관계식이 규격에 없다. 재유도가 불가능하므로 판정에서 빼고 기록으로만 둔다(값 변경 없음).",
+   "to_resolved": {
+    "face_area_max_by_block_h_role": "record_only"
+   },
+   "field_covers": [
+    "composition.face_area_max_by_block_h_role"
+   ]
+  },
+  {
+   "id": "C60",
+   "field": "card_shape (신규 절)",
+   "from": "라운딩 규칙 없음 — 테두리를 사각으로 그려도 되는지 정해진 바 없음",
+   "to": "테두리는 라운드 경로 · band_coverage ≥99% · 사각 링 허용 반지름 ≤6px · 여백은 0.293r",
+   "round": "118",
+   "value_change": true,
+   "note": "118: 12px에서 사각 링 커버리지 86.3%, 16px에서 77.5%. 라운드 경로는 전 구간 100%.",
+   "to_resolved": {
+    "band_draw_mode": "path",
+    "band_coverage_pct_min": 99.0,
+    "square_ring_radius_px_max": 6
+   },
+   "field_covers": [
+    "card_shape.band_draw_mode",
+    "card_shape.band_coverage_pct_min",
+    "card_shape.square_ring_radius_px_max"
+   ]
+  },
+  {
+   "id": "C61",
+   "field": "vertical (신규 절)",
+   "from": "16:9 전용 판정 — 세로 영상의 피드 크롭 미고려",
+   "to": "세로 영상은 9:16 썸네일 · 16:9 사용 시 블록 폭 ≤45% · 판정 화면은 4:5 크롭",
+   "round": "120",
+   "value_change": true,
+   "note": "120: 4:5 크롭은 폭의 45.0%만 남긴다(210 환산 94.5px). 블록 55.5%에서 잉크 81.1% 생존.",
+   "to_resolved": {
+    "feed_crop_kept_pct_of_width": 45.0,
+    "block_w_pct_max_when_16to9": 45.0,
+    "judge_surface": "4:5_crop"
+   },
+   "field_covers": [
+    "vertical.feed_crop_kept_pct_of_width",
+    "vertical.block_w_pct_max_when_16to9",
+    "vertical.judge_surface"
+   ]
+  },
+  {
+   "id": "C62",
+   "field": "upload (신규 절)",
+   "from": "업로드 한도·형식이 규격에 없음(001 산문에만 있음)",
+   "to": "50MB · JPG/PNG · 폭 640px 이상 · 옛 수치(2MB·1280x720) 사용 금지",
+   "round": "120",
+   "value_change": true,
+   "note": "120: 현행 원문 확인. 3840 실측 최악 20.10MB로 한도 안이라 형식 제약이 실질 병목이 아니다.",
+   "to_resolved": {
+    "bytes_max_mb": 50,
+    "formats": [
+     "JPG",
+     "PNG"
+    ],
+    "min_width_px": 640
+   },
+   "field_covers": [
+    "upload.bytes_max_mb",
+    "upload.formats",
+    "upload.min_width_px"
+   ]
+  },
+  {
+   "id": "C63",
+   "field": "operations.audit_suite / audit_suite_note",
+   "from": "감사 세 종류가 각 회차 스크립트로만 존재",
+   "to": "경로·쌍모순·재유도 세 감사를 규격에 등록",
+   "round": "119",
+   "value_change": true,
+   "note": "119: 새 값을 넣을 때 어느 감사를 돌려야 하는지 규격이 답하지 못했다.",
+   "to_resolved": {
+    "audit_suite": [
+     "069_paths",
+     "114_pairs",
+     "119_rederive"
+    ]
+   },
+   "field_covers": [
+    "operations.audit_suite"
+   ]
+  },
+  {
+   "id": "C64",
+   "field": "thumbnail_typography.tail_particle_max / tail_particle_scope / title_particle_policy / particle_strip_on_title_over_syllables / tail_particle_note",
+   "from": "조사(particle) 규칙 없음 — 썸네일·제목 음절 계산에 조사가 그대로 포함",
+   "to": "썸네일 텍스트 꼬리 조사 0 · 제목은 유지(14음절 초과 시 제거 검토)",
+   "round": "122",
+   "value_change": true,
+   "note": "122: 판정어 58%가 조사로 끝난다. 1음절 = 첫 고정의 14%. 제목에서 조사를 떼면 14음절 초과 6건 → 1건.",
+   "to_resolved": {
+    "tail_particle_max": 0,
+    "tail_particle_scope": "thumbnail_text_only",
+    "title_particle_policy": "keep_unless_over_budget",
+    "particle_strip_on_title_over_syllables": 14
+   },
+   "field_covers": [
+    "thumbnail_typography.tail_particle_max",
+    "thumbnail_typography.title_particle_policy"
+   ]
+  },
+  {
+   "id": "C65",
+   "field": "operations.audit_spec_binding / audit_spec_binding_note",
+   "from": "재유도 감사(119)가 고정 경로 117-spec-v120을 읽어 v1.21·v1.22를 감사하지 않았다",
+   "to": "감사는 현행 정본을 읽는다",
+   "round": "123",
+   "value_change": true,
+   "note": "123: 판이 두 번 올랐는데 감사 입력은 그대로였다. 감사가 낡은 정본을 통과시키는 것은 감사가 아니다.",
+   "to_resolved": {
+    "audit_spec_binding": "newest_spec"
+   },
+   "field_covers": [
+    "operations.audit_spec_binding"
+   ]
+  },
+  {
+   "id": "C66",
+   "field": "judge.aspect / judge.aspect_scope / judge.vertical_surface_note / judge.vertical_judge_px",
+   "from": "judge 210x118의 화면비·적용 범위 미기록 — 세로 판정(4:5 크롭)과 겉으로 어긋남",
+   "to": "210x118은 16:9 전용 · 세로는 4:5 크롭 94.5x118에서 판정",
+   "round": "125",
+   "value_change": true,
+   "note": "125 확장 쌍 감사가 잡은 유일한 모순. 값은 그대로 두고 적용 범위와 세로 판정 상자를 명시했다.",
+   "to_resolved": {
+    "aspect": "16:9",
+    "aspect_scope": "16:9_only",
+    "vertical_judge_px": [
+     94.5,
+     118
+    ]
+   },
+   "field_covers": [
+    "judge.aspect",
+    "judge.aspect_scope",
+    "judge.vertical_judge_px"
+   ]
+  },
+  {
+   "id": "C67",
+   "field": "thumbnail_typography.particle_strip_threshold_source",
+   "from": "particle_strip_on_title_over_syllables 14가 title_syllables_max와 같은 수인데 연결 없음",
+   "to": "값의 출처를 제목 예산으로 못박음",
+   "round": "125",
+   "value_change": false,
+   "note": "125: 같은 수를 두 이름으로 적으면 한쪽만 바뀌어 조용히 갈라진다(114의 교훈).",
+   "to_resolved": {
+    "particle_strip_threshold_source": "title.title_syllables_max"
+   },
+   "field_covers": [
+    "thumbnail_typography.particle_strip_threshold_source"
+   ]
+  },
+  {
+   "id": "C68",
+   "field": "operations.audit_suite / audit_coverage_note",
+   "from": "감사 3종 · 114 쌍 감사는 v1.18의 10쌍만 봄",
+   "to": "확장 쌍 감사(125, 9쌍) 등록 · 감사 4종",
+   "round": "125",
+   "value_change": true,
+   "note": "125: 새 절이 감사 범위 밖에 있었다. 확장 감사를 규격에 등록해 다음 판부터 함께 돌린다.",
+   "to_resolved": {
+    "audit_suite": [
+     "069_paths",
+     "114_pairs",
+     "119_rederive",
+     "125_pairs_extended"
+    ]
+   },
+   "field_covers": [
+    "operations.audit_suite"
+   ]
+  },
+  {
+   "id": "C69",
+   "field": "title_division.overlap_exempt_verdict / overlap_scope / thumb_payload_syllables_max / overlap_exempt_note",
+   "from": "겹침 상한 1단어·20%가 판정어에도 적용되는 것으로 읽힘 — 106의 '판정어를 썸네일에' 규칙과 충돌",
+   "to": "겹침 상한은 판정어 제외 내용어에만 적용 · 썸네일 새 정보 상한 4.3음절",
+   "round": "126",
+   "value_change": true,
+   "note": "126: 판정어 24건 중 20건이 20% 초과(평균 38.7%). 판정어는 의도된 반복이므로 예산에서 제외하고, 남은 새 정보를 4.3음절로 제한한다.",
+   "to_resolved": {
+    "overlap_exempt_verdict": true,
+    "overlap_scope": "content_words_excluding_verdict",
+    "thumb_payload_syllables_max": 4.3
+   },
+   "field_covers": [
+    "title_division.overlap_exempt_verdict",
+    "title_division.overlap_scope",
+    "title_division.thumb_payload_syllables_max"
+   ]
+  },
+  {
+   "id": "C70",
+   "field": "title_division.overlap_incl_verdict_record_pct",
+   "from": "판정어 포함 겹침 폭이 기록되지 않음",
+   "to": "38.7%를 기록 전용으로 남김",
+   "round": "126",
+   "value_change": false,
+   "note": "126: 앞으로 판정어 정책이 바뀌면 이 수치가 그 변화를 보여 준다. 판정에는 쓰지 않는다.",
+   "to_resolved": {
+    "overlap_incl_verdict_record_pct": 38.7
+   },
+   "field_covers": [
+    "title_division.overlap_incl_verdict_record_pct"
+   ]
+  },
+  {
+   "id": "C71",
+   "field": "title_division.source / title_division.source_note",
+   "from": "source 배열에 회차가 아닌 시각값 \"141805\" 포함 — 계보 한 칸 추적 불가",
+   "to": "시각값 제거 · 복원 불가 사실을 note로 남김",
+   "round": "129",
+   "value_change": false,
+   "note": "128 정적 감사가 찾았다. 060·061 파일에도 같은 값이 있어 어느 회차인지 복원하지 못했다. 값 변경 없음(계보 표기만 정정).",
+   "to_resolved": {
+    "source_note": "시각값 제거 · 근거는 change_log C8·C9와 085"
+   },
+   "field_covers": [
+    "title_division.source"
+   ]
+  },
+  {
+   "id": "C72",
+   "field": "lineage (신규 절)",
+   "from": "계보 표기 두 방식(change_log·source)이 규격에 설명되지 않음",
+   "to": "두 방식을 규격에 명시 · v1.0 절 예외 기록",
+   "round": "128",
+   "value_change": true,
+   "note": "128: 18절 모두 계보가 있지만 방식이 둘이고, 어느 쪽을 써야 하는지 규격이 답하지 않았다.",
+   "to_resolved": {
+    "conventions": [
+     "change_log.field_covers",
+     "section.source"
+    ]
+   },
+   "field_covers": [
+    "lineage.conventions",
+    "lineage.rule"
+   ]
+  },
+  {
+   "id": "C73",
+   "field": "title.num_verdict_unit / title.num_verdict_note",
+   "from": "num_verdict_max 1의 단위 미규정 — 문자 수인지 수량 표현인지 불명",
+   "to": "수량 표현 1개 · 비율형(\"3곳 중 1곳\")은 1개로 셈",
+   "round": "130",
+   "value_change": true,
+   "note": "130: 문자 수로 읽으면 우리 제목 5건이 위반, 수량 표현으로 읽으면 0건. 규칙의 의도는 '비교 하나'다.",
+   "to_resolved": {
+    "num_verdict_unit": "quantity_expression"
+   },
+   "field_covers": [
+    "title.num_verdict_unit",
+    "title.num_verdict_note"
+   ]
+  },
+  {
+   "id": "C74",
+   "field": "title.num_precise_max / num_round_share_min / num_round_share_target / num_round_share_note",
+   "from": "정밀 숫자 금지는 086에 있었지만 숫자 지표로 세워지지 않음",
+   "to": "소수 0 · 둥근 수 비중 하한 90%·목표 95%",
+   "round": "130",
+   "value_change": true,
+   "note": "130: 코퍼스 실측 97%. 문헌 두 편(정밀도 효과·둥근 수 정서)이 같은 방향이다.",
+   "to_resolved": {
+    "num_precise_max": 0,
+    "num_round_share_min": 90.0,
+    "num_round_share_target": 95.0
+   },
+   "field_covers": [
+    "title.num_precise_max",
+    "title.num_round_share_min",
+    "title.num_round_share_target"
+   ]
+  },
+  {
+   "id": "C75",
+   "field": "operations.ab_variants_max → experiment.variants_max",
+   "from": "ab_variants_max 2 — 근거가 적히지 않아 도구 한도로 읽혔다",
+   "to": "2 유지 · 도구 한도 3(experiment.variants_max_tool_limit)과 우리 상한 2를 분리하고 근거를 노출 예산 1.82배로 적는다",
+   "round": "134",
+   "value_change": false,
+   "note": "133: 공식 도움말 16391400은 변형 3개까지 허용한다. 값은 그대로 두고 근거만 바로잡는다.",
+   "to_resolved": {
+    "experiment.variants_max": 2,
+    "experiment.variants_max_tool_limit": 3
+   },
+   "field_covers": [
+    "operations.ab_variants_max",
+    "experiment.variants_max",
+    "experiment.variants_max_tool_limit"
+   ]
+  },
+  {
+   "id": "C76",
+   "field": "operations.variant_detect_floor_pct",
+   "from": "10% 상대 차이를 검출 하한으로 읽었다",
+   "to": "10%는 무의미 하한 · 실제 검출 폭은 노출 수의 함수(experiment.detectable_lift_model)",
+   "round": "134",
+   "value_change": false,
+   "note": "133: 4% 기준 10% 상대 차이는 총 78,946 노출이 필요해 2주 상한에서 불가능하다.",
+   "to_resolved": {
+    "operations.variant_detect_floor_role": "not_a_promise"
+   },
+   "field_covers": [
+    "operations.variant_detect_floor_pct",
+    "operations.variant_detect_floor_role",
+    "operations.variant_detect_floor_note"
+   ]
+  },
+  {
+   "id": "C77",
+   "field": "title.particle_strip_scope",
+   "from": "없음 — \"조사 제거\"의 범위 미규정",
+   "to": "any_token — 모든 어절의 조사를 뗀다",
+   "round": "134",
+   "value_change": false,
+   "note": "132: 같은 24건에서 14음절 초과가 끝 어절만 떼면 6건, 모든 어절을 떼면 1건이다.",
+   "to_resolved": {
+    "title.particle_strip_scope": "any_token"
+   },
+   "field_covers": [
+    "title.particle_strip_scope",
+    "title.particle_strip_scope_note"
+   ]
+  },
+  {
+   "id": "C78",
+   "field": "upload.min_width_px / experiment.resolution_min_px",
+   "from": "min_width_px 640 하나 — 업로드 하한과 실험 하한이 구분되지 않았다",
+   "to": "640은 업로드 수용 하한 · 실험은 1280x720(미달 시 전 변형 854x480)",
+   "round": "134",
+   "value_change": false,
+   "note": "133: 도움말 16391400의 다운스케일 규칙. 640을 실험에도 적용하면 전 변형이 480p로 내려간다.",
+   "to_resolved": {
+    "upload.min_width_px": 640,
+    "experiment.resolution_min_px": [
+     1280,
+     720
+    ]
+   },
+   "field_covers": [
+    "upload.min_width_px",
+    "upload.min_width_px_note",
+    "experiment.resolution_min_px"
+   ]
+  },
+  {
+   "id": "C79",
+   "field": "thumbnail_typography.risk_syllable_rule / risk_syllable_scope",
+   "from": "규칙에 적용 크기가 없어 10px 목록이 13px 텍스트에도 적용됐다",
+   "to": "5.0% 이하 텍스트 전용 · 6.3% 이상은 13px 목록",
+   "round": "137",
+   "value_change": true,
+   "note": "135: 13px에서 옛 목록 20자 중 17자가 통과했다(과잉 금지 85%).",
+   "to_resolved": {
+    "risk_syllable_scope": "font_pct_le_5.0"
+   },
+   "field_covers": [
+    "thumbnail_typography.risk_syllable_rule",
+    "thumbnail_typography.risk_syllable_scope"
+   ]
+  },
+  {
+   "id": "C80",
+   "field": "thumbnail_typography.risk_syllable_list_13px_path / _count / _sha256",
+   "from": "없음 — 결정적 텍스트용 목록 없음",
+   "to": "fixtures/syllable_risk_13px.json · 46자 · sha256 df7de5ee76ff17a7",
+   "round": "137",
+   "value_change": false,
+   "note": "136: 11,172자 전수, 13px·14px 두 크기 모두 2px 미달인 46자.",
+   "to_resolved": {
+    "risk_syllable_13px_count": 46
+   },
+   "field_covers": [
+    "thumbnail_typography.risk_syllable_list_13px_path",
+    "thumbnail_typography.risk_syllable_13px_count",
+    "thumbnail_typography.risk_syllable_13px_sha256"
+   ]
+  },
+  {
+   "id": "C81",
+   "field": "thumbnail_typography.risk_syllable_stroke_rule / _list_path_trimmed / _count_trimmed",
+   "from": "획 판정 규칙 없음 · 옛 목록 1,263자 그대로",
+   "to": "두 크기 일치 · 11px 확인분 528자 목록 병기(1,263자는 이력으로 남김)",
+   "round": "137",
+   "value_change": true,
+   "note": "136: 옛 목록의 58.2%(735자)가 11px에서 통과했다. 값은 지우지 않고 확인분을 새 필드로 병기한다.",
+   "to_resolved": {
+    "risk_syllable_stroke_rule": "two_size_agreement",
+    "risk_syllable_count_trimmed": 528
+   },
+   "field_covers": [
+    "thumbnail_typography.risk_syllable_stroke_rule",
+    "thumbnail_typography.risk_syllable_list_path_trimmed",
+    "thumbnail_typography.risk_syllable_count_trimmed",
+    "thumbnail_typography.risk_syllable_sha256_trimmed"
+   ]
+  },
+  {
+   "id": "C82",
+   "field": "congruence (신설)",
+   "from": "없음 — 그림-제목 일치 축이 규격에 없었다",
+   "to": "image_title positive · text_title no_gain · 중복 허용은 판정어 1개",
+   "round": "139",
+   "value_change": false,
+   "note": "138: 그림-제목 일치 +14.2pp, 글자-제목 일치 +2.2pp(유의하지 않음). 한계 4건을 같은 절에 적어 둔다.",
+   "to_resolved": {
+    "congruence.image_title": "positive",
+    "congruence.text_title": "no_gain"
+   },
+   "field_covers": [
+    "congruence"
+   ]
+  },
+  {
+   "id": "C83",
+   "field": "title_division.thumb_number_repeat_max",
+   "from": "없음 — 썸네일이 제목의 숫자를 반복해도 걸리는 규칙이 없었다",
+   "to": "0",
+   "round": "139",
+   "value_change": false,
+   "note": "138: 24건 중 18건이 이미 숫자를 갖고 있다. 같은 숫자를 다시 쓰면 새 정보가 아니다.",
+   "to_resolved": {
+    "title_division.thumb_number_repeat_max": 0
+   },
+   "field_covers": [
+    "title_division.thumb_number_repeat_max",
+    "title_division.thumb_number_repeat_note"
+   ]
+  },
+  {
+   "id": "C84",
+   "field": "thumbnail_typography.thumb_payload_syllables_min",
+   "from": "payload 상한 4.3만 있었다(126)",
+   "to": "하한 3.0 · 4음절 판정어면 3음절이 남는다",
+   "round": "139",
+   "value_change": false,
+   "note": "138: 24건 중 8건이 판정어 4음절로 payload 3.0 상태다. 하한이 있어야 \"새 정보 0\"을 검사할 수 있다.",
+   "to_resolved": {
+    "thumbnail_typography.thumb_payload_syllables_min": 3.0
+   },
+   "field_covers": [
+    "thumbnail_typography.thumb_payload_syllables_min",
+    "thumbnail_typography.thumb_payload_syllables_min_note"
+   ]
+  },
+  {
+   "id": "C85",
+   "field": "surfaces.video_16x9 / shorts_9x16 / podcast_1x1 (신설)",
+   "from": "표면이 하나(16:9)뿐이었다",
+   "to": "영상 16:9(폭 640) · Shorts 9:16(높이 640, A/B 불가) · 팟캐스트 1:1",
+   "round": "141",
+   "value_change": false,
+   "note": "140: 72431이 영상과 Shorts의 최소값 축을 다르게 적는다. 16391400은 Shorts를 A/B 대상에서 뺀다.",
+   "to_resolved": {
+    "surfaces.shorts_9x16.min_height_px": 640
+   },
+   "field_covers": [
+    "surfaces.video_16x9",
+    "surfaces.shorts_9x16",
+    "surfaces.podcast_1x1",
+    "upload.min_width_px_note"
+   ]
+  },
+  {
+   "id": "C86",
+   "field": "surfaces.vertical_safe_band_pct",
+   "from": "없음 — 세로 판의 글자 안전 띠 미규정",
+   "to": "14.84% (위·아래 각)",
+   "round": "141",
+   "value_change": false,
+   "note": "140: 9:16 → 4:5 크롭에서 높이 29.7% 손실, 위·아래 각 14.8%. 72431의 4:5 대체 규칙이 근거다.",
+   "to_resolved": {
+    "surfaces.vertical_safe_band_pct": 14.84
+   },
+   "field_covers": [
+    "surfaces.vertical_safe_band_pct",
+    "surfaces.vertical_safe_band_note",
+    "surfaces.vertical_safe_band_derivation"
+   ]
+  },
+  {
+   "id": "C87",
+   "field": "surfaces.square_safe_band_pct / crop_anchor_assumed",
+   "from": "없음 — 정사각 재사용 손실 미규정",
+   "to": "21.88% (좌·우 각) · 크롭 기준은 중앙 가정",
+   "round": "141",
+   "value_change": false,
+   "note": "140: 16:9 → 1:1 재사용 시 폭 43.8% 손실, 좌·우 각 21.9%. 크롭 기준은 확인하지 못해 가정임을 필드로 남긴다.",
+   "to_resolved": {
+    "surfaces.square_safe_band_pct": 21.88,
+    "surfaces.crop_anchor_assumed": "center"
+   },
+   "field_covers": [
+    "surfaces.square_safe_band_pct",
+    "surfaces.square_safe_band_note",
+    "surfaces.crop_anchor_assumed"
+   ]
+  }
+ ],
+ "title_division": {
+  "scheme_default": "A",
+  "scheme_definitions": {
+   "A": "질의어 = 제목, 판정어 = 썸네일",
+   "B": "질의어 = 설명(첫 문장), 판정어 = 제목",
+   "C": "반씩 나눔 (쓰지 않는다)"
+  },
+  "query_surface": "title_or_description",
+  "query_must_be_intact": true,
+  "verdict_surface": "thumbnail_or_title_head_11",
+  "thumb_chars_max": 19,
+  "thumb_chars_target": 15,
+  "overlap_content_words_max": 1,
+  "overlap_content_words_target": 0,
+  "title_width_em_max": 24.0,
+  "title_width_em_target": 22.0,
+  "title_head_chars": 11,
+  "forbidden_marks": [
+   "all_caps",
+   "bang_repeat",
+   "exaggeration"
+  ],
+  "source": [
+   "006",
+   "060",
+   "061",
+   "076",
+   "108",
+   "114"
+  ],
+  "note": "썸네일 글자는 검색 색인이 아니다(141805). C 배치는 두 경로를 모두 잃는다(061).",
+  "thumb_chars_unit": "syllables",
+  "thumb_chars_note": "076: 006의 24자는 음절 18 + 공백 6이었다(3432.9px/3456px). 단위를 음절로 못박고 값을 19로 둔다. 판정의 실제 상한은 폭(title_width_em_max 24em)이고 이 수는 경고선이다 — 24em은 음절 26자까지 들어가므로 19는 006 실측 최장 문자열의 음절 수이지 계산 상한이 아니다.",
+  "overlap_width_pct_max": 20.0,
+  "overlap_width_note": "085 측정: 2음절 단어 = 블록 15.5%, 두 단어 = 31.0%, '전세자금대출 수수료' = 46.5%. 상한을 15%로 두면 '겹침 1단어 허용'과 모순된다(2음절 한 단어가 15.5%). 그래서 20%로 올려 1단어(15.5%)는 통과, 2단어(31%)는 실패하게 했다. 15%는 목표값으로 남긴다.",
+  "overlap_width_source": "085",
+  "overlap_width_pct_target": 15.0,
+  "verdict_end_em_max": 16.0,
+  "verdict_end_em_target": 12.0,
+  "verdict_end_note": "090: 제목 24건에서 판정어가 끝나는 위치는 최대 15.06em이었고 전부 한 줄(22.4em 가정) 안이었다. 글자 수 대신 폭으로 판정한다. 상한 16em은 한 줄의 71%로 24건 전부를 통과시키고, 목표 12em(54%)은 16건을 통과시킨다. 상한을 15em으로 두면 최악 1건(15.06em)이 0.06em 차이로 걸리는데 그 정도는 판독에 의미가 없어 16em으로 잡았다.",
+  "verdict_end_source": "090",
+  "title_head_chars_role": "secondary",
+  "title_head_chars_note": "090: '앞 11자'는 같은 24건 중 11건(45.8%)만 잡는다. 판정은 verdict_end_em_max로 하고 head11은 육안 점검용 보조 지표로만 쓴다. 값 11은 남긴다(빠른 검사·기존 도구 호환).",
+  "em_rule_role": "necessary_not_sufficient",
+  "em_rule_note": "108: 16em 규칙은 090 표본 24/24를 통과시켜 아무것도 걸러내지 못했다. 반면 음절 규칙은 10건을 걸렀다. 폭 규칙은 필요조건으로 유지하고, 판정은 음절 규칙으로 한다.",
+  "char_rule_role": "latin_digit_only",
+  "char_rule_note": "114: 한글 19자는 19음절이라 14음절 규칙이 먼저 걸린다. 글자 수 상한은 라틴·숫자가 섞였을 때만 유효하다.",
+  "overlap_exempt_verdict": true,
+  "overlap_scope": "content_words_excluding_verdict",
+  "overlap_exempt_note": "126: 판정어는 106에 따라 썸네일 첫 고정에 놓이므로 제목과 겹치는 것이 설계다. 24건에서 판정어 평균 2.71음절(첫 고정의 38.7%)이라 20건이 20% 상한을 넘었다. 겹침 상한은 판정어를 제외한 내용어에 적용한다.",
+  "thumb_payload_syllables_max": 4.3,
+  "thumb_payload_note": "126: 썸네일이 실제로 더하는 새 정보 = 7음절(106) - 판정어 평균 2.71음절. 판정어가 짧으면 늘어난다(1음절 판정어면 6.0음절).",
+  "overlap_incl_verdict_record_pct": 38.7,
+  "overlap_exempt_source": [
+   "126",
+   "085",
+   "106"
+  ],
+  "source_note": "129: source 배열에 회차가 아닌 시각값 \"141805\"가 섞여 있었다(060·061 파일에도 같은 값). 어느 회차인지 복원하지 못해 제거하고, 근거는 change_log C8·C9와 085로 남긴다.",
+  "thumb_number_repeat_max": 0,
+  "thumb_number_repeat_note": "138: 24건 중 18건이 이미 제목에 숫자를 갖고 있다. 썸네일이 같은 숫자를 다시 쓰면 새 정보가 아니라 중복이다.",
+  "thumb_number_repeat_source": [
+   "138",
+   "130"
+  ]
+ },
+ "counter_rules": {
+  "counter_px_210_min": 2,
+  "counter_px_210_target": 4,
+  "counter_survives_5pct_min": 60,
+  "counter_survives_5pct_target": 80,
+  "avoid_jamo": {
+   "list": [
+    "ㅁ",
+    "ㅇ"
+   ],
+   "scope": "any size",
+   "reason": "066/067: 5~10% 전 구간 카운터 0px. ㅁ은 세로획이 210에서 중간 회색으로 흐려 상자가 닫히지 않고 ㅇ은 링이 끊긴다"
+  },
+  "safe_jamo_above_7pct": {
+   "list": [
+    "ㅎ",
+    "ㅂ"
+   ],
+   "reason": "067: 7% 이상에서 카운터 4px로 포화"
+  },
+  "double_final_forbidden_as_keyword": {
+   "list": [
+    "값",
+    "닭"
+   ],
+   "reason": "067: 겹받침은 10%에서도 카운터 2px"
+  },
+  "size_up_rationale": "획 두께·잉크 면적 (카운터 아님). 066/067: 5%->10%에서 카운터 생존 음절 4/6 동일",
+  "ink_px_210_min": 12,
+  "ink_px_210_target": 45,
+  "stroke_px_210_min": 1,
+  "stroke_px_210_target": 2,
+  "source": [
+   "066",
+   "067",
+   "007",
+   "070"
+  ],
+  "canonical_metric": {
+   "name": "counter_px_210",
+   "round": "067",
+   "reason": "폭 기준이 판독에 직접 대응한다. 066의 개수 기준(카운터>=1)은 1px 틈도 '있음'으로 세어 과대평가한다.",
+   "reconciles": "066 5% 카운터 보유 5/12 -> 7% 4/12(0인 음절 7 -> 8) vs 067 5~10% 4/6 동일. 표본(12 vs 6)과 기준(개수 vs 폭)이 달라 보이지만, 폭 기준으로 보면 두 회차 모두 '크기로 늘지 않는다'로 같다."
+  },
+  "sample_note": "066: 12음절(카운터 보유 5) · 067: 6음절(카운터 보유 6, 무·이 포함) — 067이 겨·닭을 빼고 무·이를 넣어 카운터 보유 음절만 비교했다.",
+  "measure_weight": "SemiBold",
+  "measure_weight_note": "070: 카운터 지표를 재는 굵기를 고정한다. 7%에서 굵기 4종 모두 카운터 폭 2px 이상 4/8로 같지만, 희(ㅎ)는 Bold부터 4px→2px로 줄어 굵기를 지정하지 않으면 판정이 흔들린다.",
+  "weight_effect": {
+   "counter_gain": "없음 — 7%에서 Regular·SemiBold·Bold·ExtraBold 모두 4/8 (호바값희)",
+   "stroke_gain": "Bold에서 획 2px(8음절 전부). 같은 획을 크기로 얻으려면 9%(폭 8.6%p)",
+   "width_cost_pct_korean": 0.0,
+   "width_cost_note": "한글 음절 전진 폭 0.92em이 네 굵기에서 동일(5% 9.68px·7% 13.51px feed). 041의 문장 단위 0.5%p는 자간·글리프가 섞인 값",
+   "hieut_cost": "희 7%: Regular·SemiBold 4px → Bold·ExtraBold 2px",
+   "rule": "카운터는 굵기로 사지 않는다(문구 단계 C12로 해결). 굵기는 획·대비 전용",
+   "source": [
+    "070"
+   ]
+  },
+  "counter_survives_5pct_status": "informational — 개수 기준. 068 canonical_metric이 폭 기준을 정본으로 정했으므로 이 값으로 판정하지 않는다",
+  "stroke_guarantee_note": "104: 폰트 5% 하한은 어떤 카드 폭에서도 획 1px을 보장하지 않는다(210에서 0.80px, Bold 13.5%em). 5%는 최소 허용이고, 판독 보장은 7%(W>=188.3px)부터다."
+ },
+ "pending_proposals": [],
+ "pending_proposals_note": "C22~C25는 v1.7에서 change_log로 승격됐다. 현재 예약 번호 없음.",
+ "title_alignment": {
+  "line_align_default": "left",
+  "line_align_center_min_balance": 0.83,
+  "line_start_shift_px_max": 8.0,
+  "right_align_allowed": false,
+  "one_line_align_free": true,
+  "balance_reference_chars": 12,
+  "line_start_shift_formula": "0.5 * (1 - balance) * first_line_px",
+  "note": "116: 두 줄 이상은 좌측 정렬. 가운데 정렬은 줄 배분 균형이 0.83 이상일 때만 허용한다. 020의 균형 하한 0.55는 줄바꿈용이므로 정렬 허가 기준으로 쓰지 않는다.",
+  "source": [
+   "116",
+   "020"
+  ]
+ },
+ "card_shape": {
+  "band_draw_mode": "path",
+  "band_coverage_pct_min": 99.0,
+  "band_coverage_pct_target": 100.0,
+  "corner_radius_unit": "pct_of_width",
+  "corner_radius_px_210_typical": 12.0,
+  "corner_radius_pct_210": 5.7,
+  "square_ring_radius_px_max": 6,
+  "margin_corner_min_formula": "r*(1-1/sqrt2) = 0.293r",
+  "margin_corner_ok_for_margin8_px": 27.3,
+  "note": "118: 사각 링을 둥근 마스크로 자르면 모서리에서 테두리가 끊긴다(12px에서 둘레의 13.7% 손실, 16px에서 22.5%). 끊김 임계는 (r-2)*sqrt2 <= r → r <= 6.83px. 테두리를 라운드 경로로 그리면 어떤 반지름에서도 100%다. 8px 여백은 라운딩 27.3px까지 안쪽에 남는다.",
+  "source": [
+   "118",
+   "049",
+   "117"
+  ]
+ },
+ "vertical": {
+  "thumbnail_aspect": "9:16",
+  "thumbnail_px": [
+   2160,
+   3840
+  ],
+  "feed_crop_aspect": "4:5",
+  "feed_crop_kept_pct_of_width": 45.0,
+  "block_w_pct_max_when_16to9": 45.0,
+  "block_w_pct_target_when_16to9": 38.0,
+  "judge_surface": "4:5_crop",
+  "judge_width_px_at_210_equivalent": 94.5,
+  "note": "120: 유튜브 도움말 — 세로 영상에 16:9 썸네일을 올리면 홈·탐색·구독 피드에서는 자동 생성 4:5가 보인다. 3840x2160의 4:5 가운데 크롭은 1728x2160으로 폭의 45.0%만 남는다. 블록 폭 55.5%에서 잉크 81.1%만 생존(21자 중 4자 소실).",
+  "source": [
+   "120",
+   "017",
+   "001"
+  ]
+ },
+ "upload": {
+  "bytes_max_mb": 50,
+  "bytes_max_mb_mobile": 50,
+  "bytes_max_mb_podcast": 10,
+  "formats": [
+   "JPG",
+   "PNG"
+  ],
+  "min_width_px": 640,
+  "stale_values_do_not_use": [
+   "2MB",
+   "1280x720 as recommended"
+  ],
+  "note": "120 재확인(2026-12-29): 데스크톱 50MB·모바일 영상 50MB·팟캐스트 10MB. 3840x2160 실측 최악은 디테일형 PNG 20.10MB로 한도 안이다. 2MB·1280x720은 옛 수치이며 현행 원문에 없다.",
+  "source": [
+   "120",
+   "001"
+  ],
+  "min_width_px_note": "C78: 640은 영상 16:9의 업로드 수용 하한이다. Shorts는 폭이 아니라 높이 640이며(surfaces.shorts_9x16), 실험 썸네일은 별도 하한 1280x720을 지킨다(experiment.resolution_min_px). 세 값을 한 값으로 합치지 않는다.",
+  "min_width_px_source": [
+   "001",
+   "120",
+   "133",
+   "140"
+  ]
+ },
+ "lineage": {
+  "conventions": [
+   "change_log.field_covers",
+   "section.source"
+  ],
+  "rule": "값을 바꾸면 change_log 항목을 만들고 field_covers에 정본 경로를 적는다. 절을 새로 만들면 source 배열에 회차 번호만 적는다(시각·날짜 금지).",
+  "legacy_sections": [
+   "punctuation",
+   "photo_background",
+   "exposure",
+   "ledger"
+  ],
+  "legacy_note": "v1.0(030)에서 들어온 절은 source 배열만 쓴다. change_log 규약은 050(v1.1)부터다.",
+  "source": [
+   "128",
+   "129"
+  ]
+ },
+ "experiment": {
+  "variants_max": 2,
+  "variants_max_tool_limit": 3,
+  "variants_max_basis": "노출 예산 — 3변형은 같은 판정에 총 노출 1.82배(4% 기준 13,486 → 24,495)",
+  "variants_max_note": "133: 공식 도구는 3개까지 허용한다. 우리 상한 2는 도구 한도가 아니라 노출 예산에서 나온 값이다. 도구 한도와 우리 상한을 따로 적어 혼동을 막는다.",
+  "modes": [
+   "title_only",
+   "thumbnail_only",
+   "title_and_thumbnail"
+  ],
+  "resolution_min_px": [
+   1280,
+   720
+  ],
+  "downscale_if_any_below_px": [
+   854,
+   480
+  ],
+  "resolution_note": "133: 도움말 16391400 — \"If the resolution of any thumbnail is lower than 720p (1280 x 720), all experiment thumbnails will be downscaled to 480p (854 x 480).\" 변형 하나가 작으면 전부 내려간다.",
+  "edit_during_test": "forbidden_test_stops",
+  "decision_metric": "watch_time_share",
+  "outcomes": [
+   "winner",
+   "performed_same",
+   "inconclusive"
+  ],
+  "inconclusive_default": "first_uploaded",
+  "control_group": "small_percentage_excluded_from_calculation",
+  "read_floor_impressions": 30000,
+  "read_floor_hours": 24,
+  "read_floor_note": "133: 다이내믹 썸네일 도움말 18997321 — \"The system needs at least 24 hours or 30,000 impressions before it can display reliable Watch Time results.\"",
+  "days_max": 14,
+  "days_target": 7,
+  "detectable_lift_model": {
+   "alpha": 0.05,
+   "power": 0.8,
+   "test": "two_proportion_two_sided",
+   "table_ref": "fixtures/ab_power_133.json"
+  },
+  "detectable_lift_note": "133: 하루 1,000노출이면 2주 안에 잡히는 것은 기준 4%에서 +1pp가 한계다. +0.5pp는 51일이 걸린다. 노출이 이보다 적으면 A/B 대신 규격 검사로 닫는다.",
+  "source": [
+   "133"
+  ]
+ },
+ "congruence": {
+  "image_title": "positive",
+  "text_title": "no_gain",
+  "image_title_effect": "선택 확률 +14.2pp (p<0.01), 호기심 +0.072 (p<0.01)",
+  "text_title_effect": "선택 확률 +2.2pp (유의하지 않음), 호기심 +0.015 (유의하지 않음)",
+  "field_sample": "10,098편 · 233채널 (관찰 연구)",
+  "experiment_sample": "996명 사전등록 실험",
+  "thumbnail_text_presence": "positive",
+  "allowed_duplication": "판정어 1개 (title_division.overlap_content_words_max)",
+  "short_redundancy_support": "Mayer & Johnson 2008: 도해 옆 2~3단어 중복은 기억 d=0.47·0.70 상승",
+  "review_support": "2023 리뷰 63편: 그림+글자 내용 반복은 손해, 키워드만 넣으면 이득",
+  "attention_split": "썸네일이 제목보다 시선 1.84배 (n=19)",
+  "caveats": [
+   "2026 preprint · 인용 0회",
+   "현장 연구는 관찰값 — 저자들도 인과로 읽지 말라고 적음",
+   "영어 코퍼스",
+   "글자 쪽 인과 효과는 실험에서 유의하지 않음"
+  ],
+  "source": [
+   "138"
+  ]
+ },
+ "surfaces": {
+  "video_16x9": {
+   "aspect": "16:9",
+   "min_width_px": 640,
+   "target_px": [
+    3840,
+    2160
+   ],
+   "judge_px": [
+    210,
+    118
+   ],
+   "source": [
+    "140",
+    "001"
+   ]
+  },
+  "shorts_9x16": {
+   "aspect": "9:16",
+   "min_height_px": 640,
+   "target_px": [
+    2160,
+    3840
+   ],
+   "ab_test": false,
+   "judge_px": [
+    94.5,
+    118
+   ],
+   "note": "140: 최소값의 축이 폭이 아니라 높이다. 72431 — \"minimum width of 640 pixels for videos and a minimum height of 640 pixels for Shorts.\" 16391400 — Shorts는 A/B 대상이 아니다.",
+   "source": [
+    "140",
+    "133"
+   ]
+  },
+  "podcast_1x1": {
+   "aspect": "1:1",
+   "target_px": null,
+   "note": "140: 72431 — \"For podcast playlists, upload a thumbnail with an aspect ratio of 1:1 instead of 16:9.\" 공식 문서에 해상도 값은 없다.",
+   "source": [
+    "140"
+   ]
+  },
+  "vertical_safe_band_pct": 14.84,
+  "vertical_safe_band_note": "140: 9:16을 4:5로 자르면 높이의 29.7%가 잘리고 위·아래 각 14.8%다. 72431 — \"Vertical videos with 16:9 custom thumbnails will be replaced by an auto-generated 4:5 thumbnail on the home, explore, and subscription pages.\"",
+  "vertical_safe_band_derivation": "100*(1-(5/4)/(16/9))/2 = 14.84",
+  "square_safe_band_pct": 21.88,
+  "square_safe_band_note": "140: 16:9를 1:1로 재사용하면 폭의 43.8%가 잘리고 좌·우 각 21.9%다. 팟캐스트 재생목록 자산은 1:1로 새로 그린다.",
+  "square_safe_band_derivation": "100*(1-720/1280)/2 = 21.88",
+  "crop_anchor_assumed": "center",
+  "crop_anchor_note": "140 한계: 자동 생성본의 크롭 기준을 확인하지 못해 균등(중앙) 크롭을 가정했다. 상단 정렬이면 위쪽만 29.7%가 잘린다.",
+  "source": [
+   "140"
+  ]
+ }
+}

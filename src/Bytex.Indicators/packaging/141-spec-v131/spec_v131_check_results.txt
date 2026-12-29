@@ -1,0 +1,27 @@
+Round 141 - surface rules consistency check
+
+canon v1.31 · checks 23 · failed 0
+
+OK   loader_expected_min_version                  got="1.31" want="1.31"
+OK   readme_current_canon_line                    got="**현행 정본: 141(v1.31)** — 규격 판이 올라가면 이 줄도 함께 고칩니다." want="(v1.31)"
+OK   supersedes_points_to_v130                    got="1.30" want="1.30"
+OK   vertical band recomputes                     got=14.84 want=14.84
+OK   square band recomputes                       got=21.88 want=21.88
+OK   video floor is a width                       got=640 want=640
+OK   shorts floor is a height                     got=640 want=640
+OK   shorts has no width floor                    got=false want=false
+OK   shorts aspect                                got="9:16" want="9:16"
+OK   shorts carries no A/B                        got=false want=false
+OK   podcast aspect                               got="1:1" want="1:1"
+OK   podcast has no invented resolution           got=null want=null
+OK   crop anchor recorded as an assumption        got="center" want="center"
+OK   upload note scopes 640 to video              got="C78: 640은 영상 16:9의 업로드 수용 하한이다. Shorts는 " want="mentions both"
+OK   judge stays 16:9 scoped                      got="16:9_only" want="16:9_only"
+OK   140 loss share reproduces (exact 29.6875)    got=29.69 want=29.69
+OK   140 per-side band matches canon              got=14.84 want=14.84
+OK   140 square band matches canon                got=21.88 want=21.88
+OK   change_log has C85                           got=true want=true
+OK   change_log has C86                           got=true want=true
+OK   change_log has C87                           got=true want=true
+OK   change_log round 141 entries                 got=["141", "141", "141"] want="141"
+OK   pending_proposals empty                      got=[] want=[]

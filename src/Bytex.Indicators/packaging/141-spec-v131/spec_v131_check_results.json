@@ -1,0 +1,150 @@
+{
+ "round": 141,
+ "canon_version": "1.31",
+ "checks": 23,
+ "failed": 0,
+ "items": [
+  {
+   "check": "loader_expected_min_version",
+   "ok": true,
+   "got": "1.31",
+   "want": "1.31"
+  },
+  {
+   "check": "readme_current_canon_line",
+   "ok": true,
+   "got": "**현행 정본: 141(v1.31)** — 규격 판이 올라가면 이 줄도 함께 고칩니다.",
+   "want": "(v1.31)"
+  },
+  {
+   "check": "supersedes_points_to_v130",
+   "ok": true,
+   "got": "1.30",
+   "want": "1.30"
+  },
+  {
+   "check": "vertical band recomputes",
+   "ok": true,
+   "got": 14.84,
+   "want": 14.84
+  },
+  {
+   "check": "square band recomputes",
+   "ok": true,
+   "got": 21.88,
+   "want": 21.88
+  },
+  {
+   "check": "video floor is a width",
+   "ok": true,
+   "got": 640,
+   "want": 640
+  },
+  {
+   "check": "shorts floor is a height",
+   "ok": true,
+   "got": 640,
+   "want": 640
+  },
+  {
+   "check": "shorts has no width floor",
+   "ok": true,
+   "got": false,
+   "want": false
+  },
+  {
+   "check": "shorts aspect",
+   "ok": true,
+   "got": "9:16",
+   "want": "9:16"
+  },
+  {
+   "check": "shorts carries no A/B",
+   "ok": true,
+   "got": false,
+   "want": false
+  },
+  {
+   "check": "podcast aspect",
+   "ok": true,
+   "got": "1:1",
+   "want": "1:1"
+  },
+  {
+   "check": "podcast has no invented resolution",
+   "ok": true,
+   "got": null,
+   "want": null
+  },
+  {
+   "check": "crop anchor recorded as an assumption",
+   "ok": true,
+   "got": "center",
+   "want": "center"
+  },
+  {
+   "check": "upload note scopes 640 to video",
+   "ok": true,
+   "got": "C78: 640은 영상 16:9의 업로드 수용 하한이다. Shorts는 ",
+   "want": "mentions both"
+  },
+  {
+   "check": "judge stays 16:9 scoped",
+   "ok": true,
+   "got": "16:9_only",
+   "want": "16:9_only"
+  },
+  {
+   "check": "140 loss share reproduces (exact 29.6875)",
+   "ok": true,
+   "got": 29.69,
+   "want": 29.69
+  },
+  {
+   "check": "140 per-side band matches canon",
+   "ok": true,
+   "got": 14.84,
+   "want": 14.84
+  },
+  {
+   "check": "140 square band matches canon",
+   "ok": true,
+   "got": 21.88,
+   "want": 21.88
+  },
+  {
+   "check": "change_log has C85",
+   "ok": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "change_log has C86",
+   "ok": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "change_log has C87",
+   "ok": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "change_log round 141 entries",
+   "ok": true,
+   "got": [
+    "141",
+    "141",
+    "141"
+   ],
+   "want": "141"
+  },
+  {
+   "check": "pending_proposals empty",
+   "ok": true,
+   "got": [],
+   "want": []
+  }
+ ]
+}
